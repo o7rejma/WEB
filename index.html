@@ -1,0 +1,4105 @@
+ <head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <link rel="icon" type="resimler/png" href="resimler/logo.png">
+  <title>Beşiktaş JK – 1903’ten Günümüze</title>
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" type="image/png" href="resimler/bjk.jpg">
+  <link rel="apple-touch-icon" href="resimler/bjk.jpg">
+
+  <!-- Harici CSS -->
+  <link href="style.css" rel="stylesheet" />
+</head>
+
+<body>
+  <!-- Yükleniyor ekranı -->
+  <div class="loading" id="loading">
+    <div class="loading-logo">⚫⚪</div>
+  </div>
+  <!-- Arka plan animasyonu + Yukarı çık butonu + mobil menü -->
+  <div class="animated-bg"></div>
+  <button class="scroll-top" id="scrollTop">🦅
+  </button>
+  <div class="mobile-menu-btn" id="mobileMenuBtn">☰</div>
+  <header id="header">
+    <div class="header-content">
+      <!-- Logo + başlık -->
+      <div class="logo-section" id="logoSection">
+        <div class="logo">
+          <img alt="Beşiktaş JK Logosu" decoding="async" loading="eager" src="Resimler/logo.png" />
+        </div>
+        <h1>Beşiktaş Jimnastik Kulübü</h1>
+      </div>
+      <nav class="top-nav">
+        <div class="nav-left">
+          <ul id="navMenu">
+            <li><a class="nav-link active" data-page="home" data-lang="1" href="#">Ana Sayfa</a></li>
+            <li><a class="nav-link" data-page="kadro" data-lang="nav_squad" href="#">Kadro</a></li>
+            <li><a class="nav-link" data-page="efsaneler" data-lang="nav_legends" href="#">Efsaneler</a></li>
+            <li><a class="nav-link" data-page="tarih" data-lang="nav_history" href="#">Tarih</a></li>
+            <li><a class="nav-link" data-page="istatistikler" data-lang="nav_stats" href="#">İstatistikler</a></li>
+            <li><a class="nav-link" data-page="kulup" data-lang="nav_club" href="#">Kulüp</a></li>
+            <li><a class="nav-link" data-page="iletisim" data-lang="nav_contact" href="#">Hakkımızda</a></li>
+
+            <!-- Dil seçeneği artık MENÜNÜN içinde -->
+            <li class="nav-lang-item">
+              <button class="nav-lang-btn" id="languageToggle" type="button">ENGLISH</button>
+            </li>
+          </ul>
+        </div>
+      </nav>
+
+      <!-- Logonun altına / nav’ın altına açılan sayfanın adı -->
+      <div class="page-nav" id="pageNav">
+        <button aria-label="Önceki sayfa" class="page-nav-btn" id="prevPageBtn" type="button">
+          <span class="page-nav-arrow">‹</span>
+          <span class="page-nav-label" id="prevPageLabel">Önceki</span>
+        </button>
+        <div class="page-title-display" id="pageTitleDisplay">Ana Sayfa</div>
+        <button aria-label="Sonraki sayfa" class="page-nav-btn" id="nextPageBtn" type="button">
+          <span class="page-nav-label" id="nextPageLabel">Sonraki</span>
+          <span class="page-nav-arrow">›</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ANA CONTAINER -->
+  <div class="container">
+
+    <!-- ================= ANA SAYFA ================= -->
+
+    <div class="page-content active" id="home">
+      <section class="hero">
+        <h2 data-lang="hero_title">⚫⚪ KARA KARTALLAR ⚫⚪</h2>
+        <p data-lang="hero_subtitle">1903'ten bu yana tutkuyla yaşayan bir efsane | BeşiktAŞK</p>
+      </section>
+
+
+      <!-- CANLI MAÇ -->
+      <section class="live-match">
+        <div class="live-match-card">
+
+          <!-- Ev Sahibi -->
+          <div class="live-team live-team-home">
+            <div class="live-team-left">
+              <img alt="Beşiktaş" class="live-team-logo" decoding="async" loading="eager" src="resimler/besiktas.png" />
+              <div class="live-team-text">
+                <span class="live-team-name">Beşiktaş</span>
+                <span class="live-team-role">Ev Sahibi</span>
+              </div>
+            </div>
+            <div class="live-team-score">2</div>
+          </div>
+
+          <!-- Orta Bilgi -->
+          <div class="live-center">
+            <button class="live-badge">CANLI</button>
+            <div class="live-minute">90</div>
+            <div class="live-league">Süper Lig</div>
+            <div class="live-stadium">📍 Beşiktaş Park</div>
+          </div>
+
+          <!-- Deplasman -->
+          <div class="live-team live-team-away">
+            <div class="live-team-score">1</div>
+            <div class="live-team-right">
+              <img alt="Fenerbahçe" class="live-team-logo" decoding="async" loading="eager"
+                src="resimler/fenerbahce.png" />
+              <div class="live-team-text">
+                <span class="live-team-name">Fenerbahçe</span>
+                <span class="live-team-role">Deplasman</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sonraki Maç -->
+      <section class="next-match">
+        <h3 class="section-title" id="nextMatchTitle" data-lang="next_match_title">⚽ Sonraki Maç</h3>
+        <div class="next-match-card">
+
+
+          <!-- Ev Sahibi -->
+          <div class="team-block">
+            <img alt="Keçiörengücü" class="team-logo" decoding="async" loading="lazy" src="resimler/keci.jpg" />
+            <span class="team-name">Keçiörengücü</span>
+          </div>
+
+          <!-- Maç Bilgileri -->
+          <div class="match-info">
+            <p class="match-date">📅15 Ocak 2026 | 20:30</p>
+            <p class="match-stadium">🏟 Tüpraş Stadyumu </p>
+          </div>
+
+          <!-- Deplasman -->
+          <div class="team-block">
+            <img alt="Beşiktaş" class="team-logo" decoding="async" loading="lazy" src="resimler/besiktas.png" />
+            <span class="team-name">Beşiktaş</span>
+          </div>
+        </div>
+
+        <!-- Geri Sayım -->
+        <div class="countdown-wrapper">
+          <div class="count-box">
+            <span id="gun">05</span>
+            <p data-lang="label_day">GÜN</p>
+          </div>
+          <div class="count-box">
+            <span id="saat">01</span>
+            <p data-lang="label_hour">SAAT</p>
+          </div>
+          <div class="count-box">
+            <span id="dakika">34</span>
+            <p data-lang="label_minute">DAKİKA</p>
+          </div>
+          <div class="count-box">
+            <span id="saniye">53</span>
+            <p data-lang="label_second">SANİYE</p>
+          </div>
+        </div>
+      </section>
+
+
+      <div class="news-ticker">
+        <div class="news-ticker-content">
+          <span class="news-item">🔥 Ole Gunnar Solskjær yeni teknik direktör!</span>
+          <span class="news-item">🏆 Türkiye Kupası Şampiyonu! (Beşiktaş 3-2 Trabzonspor)</span>
+          <span class="news-item">⚡ Süper Kupa'da Tarihi Zafer: Beşiktaş 5-0 Galatasaray!</span>
+          <span class="news-item">⭐ Yıldız Transferler: Immobile, Rafa Silva, Paulista, Uduokhai, Abraham!</span>
+          <span class="news-item">🏟 Stadyumun yeni adı: Beşiktaş Park!</span>
+          <span class="news-item">👔 Yeni Başkan Serdal Adalı seçildi!</span>
+          <span class="news-item">🎫 Kombine Satışlarında yeni rekor kırıldı!</span>
+          <span class="news-item">🦅 Kartal Yuvası 2025 Koleksiyonu satışta!</span>
+          <span class="news-item">🎓 Altyapıdan 3 genç yıldız A Takıma yükseldi!</span>
+          <span class="news-item">💼 3 yıllık yeni ana sponsorluk anlaşması imzalandı!</span>
+          <span class="news-item">🌍 19 Mart Dünya Beşiktaşlılar Günü kutlandı!</span>
+          <span class="news-item">📱 Mobil Uygulama 2.0 versiyonu yayında!</span>
+          <span class="news-item">🎟 Fenerbahçe derbisi biletleri tükendi!</span>
+          <span class="news-item">🎉 Sezon Lansman Gecesi Beşiktaş Park'ta yapıldı!</span>
+          <span class="news-item">🧤 Gençler için Kaleci Akademisi projesi başladı!</span>
+          <span class="news-item">🏟 Stat turuna Soyunma Odası ve VAR odası eklendi!</span>
+          <span class="news-item">🤝 Taraftar dernekleri İstanbul'da buluştu!</span>
+          <span class="news-item">🎮 Beşiktaş eSpor takımı Avrupa'da final oynadı!</span>
+          <span class="news-item">📊 Dijital üyelikte 100 bin barajı aşıldı!</span>
+          <span class="news-item">🚌 Deplasman organizasyonları açıklandı!</span>
+        </div>
+      </div>
+
+      <!-- Puan Durumu Tablosu -->
+      <h3 class="section-title" id="homeStandingsTitle" data-lang="standings_title">Puan Durumu</h3>
+      <div class="standings-table">
+        <table>
+          <thead>
+            <tr>
+              <th data-lang="th_rank">Sıra</th>
+              <th data-lang="th_team">Takım</th>
+              <th></th>
+              <th data-lang="th_played">O</th>
+              <th data-lang="th_won">G</th>
+              <th data-lang="th_drawn">B</th>
+              <th data-lang="th_lost">M</th>
+              <th data-lang="th_points">P</th>
+              <th data-lang="th_avg">Av</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td>🟡🔴 Galatasaray</td>
+              <td></td>
+              <td>17</td>
+              <td>13</td>
+              <td>3</td>
+              <td>1</td>
+              <td>42</td>
+              <td>+27</td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>🟡🔵 Fenerbahçe</td>
+              <td></td>
+              <td>17</td>
+              <td>11</td>
+              <td>6</td>
+              <td>0</td>
+              <td>39</td>
+              <td>+25</td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td>🔵🔴 Trabzonspor</td>
+              <td></td>
+              <td>17</td>
+              <td>10</td>
+              <td>5</td>
+              <td>2</td>
+              <td>35</td>
+              <td>+13</td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td>🟢 Göztepe</td>
+              <td></td>
+              <td>17</td>
+              <td>9</td>
+              <td>5</td>
+              <td>3</td>
+              <td>32</td>
+              <td>+12</td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td>⚫⚪ Beşiktaş</td>
+              <td></td>
+              <td>17</td>
+              <td>8</td>
+              <td>5</td>
+              <td>4</td>
+              <td>29</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>6</td>
+              <td>🔴🟢 Samsunspor</td>
+              <td></td>
+              <td>17</td>
+              <td>6</td>
+              <td>7</td>
+              <td>4</td>
+              <td>25</td>
+              <td>2</td>
+            </tr>
+            <tr>
+              <td>7</td>
+              <td>⚫⚪ Başakşehir</td>
+              <td></td>
+              <td>17</td>
+              <td>6</td>
+              <td>5</td>
+              <td>6</td>
+              <td>23</td>
+              <td>+9</td>
+            </tr>
+            <tr>
+              <td>8</td>
+              <td>🔵🟡 Kocaelispor</td>
+              <td></td>
+              <td>17</td>
+              <td>6</td>
+              <td>5</td>
+              <td>6</td>
+              <td>23</td>
+              <td>-2</td>
+            </tr>
+            <tr>
+              <td>9</td>
+              <td>🔵🟢 Gaziantep</td>
+              <td></td>
+              <td>17</td>
+              <td>6</td>
+              <td>5</td>
+              <td>6</td>
+              <td>23</td>
+              <td>-6</td>
+            </tr>
+            <tr>
+              <td>10</td>
+              <td>🔴⚫ Alanyaspor</td>
+              <td></td>
+              <td>17</td>
+              <td>4</td>
+              <td>9</td>
+              <td>4</td>
+              <td>21</td>
+              <td>1</td>
+            </tr>
+            <tr>
+              <td>11</td>
+              <td>🔵🟤 Gençlerbirliği</td>
+              <td></td>
+              <td>17</td>
+              <td>5</td>
+              <td>3</td>
+              <td>9</td>
+              <td>18</td>
+              <td>-3</td>
+            </tr>
+            <tr>
+              <td>12</td>
+              <td>🔴🟣Çaykur Rizespor</td>
+              <td></td>
+              <td>17</td>
+              <td>4</td>
+              <td>6</td>
+              <td>7</td>
+              <td>18</td>
+              <td>-14</td>
+            </tr>
+            <tr>
+              <td>13</td>
+              <td>🟠🔵 Konyaspor</td>
+              <td></td>
+              <td>17</td>
+              <td>4</td>
+              <td>5</td>
+              <td>8</td>
+              <td>17</td>
+              <td>-8</td>
+            </tr>
+            <tr>
+              <td>14</td>
+              <td>🔵⚫ Kasımpaşa</td>
+              <td></td>
+              <td>17</td>
+              <td>3</td>
+              <td>6</td>
+              <td>8</td>
+              <td>15</td>
+              <td>-10</td>
+            </tr>
+            <tr>
+              <td>15</td>
+              <td>🔴🟡Antalyaspor</td>
+              <td></td>
+              <td>17</td>
+              <td>4</td>
+              <td>3</td>
+              <td>10</td>
+              <td>15</td>
+              <td>-15</td>
+            </tr>
+            <tr>
+              <td>16</td>
+              <td>🟤⚫ Kayserispor</td>
+              <td></td>
+              <td>17</td>
+              <td>2</td>
+              <td>9</td>
+              <td>6</td>
+              <td>15</td>
+              <td>-17</td>
+            </tr>
+            <tr>
+              <td>17</td>
+              <td>🔵🟠Eyüpspor</td>
+              <td></td>
+              <td>17</td>
+              <td>3</td>
+              <td>4</td>
+              <td>10</td>
+              <td>13</td>
+              <td>-14</td>
+            </tr>
+            <tr>
+              <td>18</td>
+              <td>⚫🔴Karagümrük</td>
+              <td></td>
+              <td>17</td>
+              <td>2</td>
+              <td>3</td>
+              <td>12</td>
+              <td>9</td>
+              <td>-18</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Maç takvimi -->
+      <h3 class="section-title" id="homeMatchScheduleTitle" data-lang="schedule_title">Maç Takvimi</h3>
+      <div class="table-container match-schedule-table">
+        <table>
+          <thead>
+            <tr>
+              <th data-lang="th_date">Tarih</th>
+              <th data-lang="th_home">Ev Sahibi</th>
+              <th data-lang="th_score">Skor</th>
+              <th data-lang="label_away">Deplasman</th>
+              <th data-lang="th_league">Lig</th>
+            </tr>
+          </thead>
+          <tbody id="matchTableBody">
+
+            <!-- LİG MAÇLARI -->
+            <tr>
+              <td>13 Eyl 2025</td>
+              <td>🟠🔵 Alanyaspor</td>
+              <td>2–0</td>
+              <td>⚫⚪ Beşiktaş</td>
+              <td>Süper Lig</td>
+            </tr>
+            <tr>
+              <td>19 Eyl 2025</td>
+              <td>⚫🟠 Başakşehir</td>
+              <td>2–1</td>
+              <td>⚫⚪ Beşiktaş</td>
+              <td>Süper Lig</td>
+            </tr>
+            <tr>
+              <td>24 Eyl 2025</td>
+              <td>🟡🔴 Göztepe</td>
+              <td>3–0</td>
+              <td>⚫⚪ Beşiktaş</td>
+              <td>Süper Lig</td>
+            </tr>
+            <tr>
+              <td>29 Eyl 2025</td>
+              <td>🟠🔵 Kayserispor</td>
+              <td>0–4</td>
+              <td>⚫⚪ Beşiktaş</td>
+              <td>Süper Lig</td>
+            </tr>
+            <tr>
+              <td>4 Eki 2025</td>
+              <td>⚫⚪ Beşiktaş</td>
+              <td>3–1</td>
+              <td>🔵⚫ Kocaelispor</td>
+              <td>Süper Lig</td>
+            </tr>
+            <tr>
+              <td>18 Eki 2025</td>
+              <td>🟡🔴 Galatasaray</td>
+              <td>1–1</td>6
+              <td>⚫⚪ Beşiktaş</td>
+              <td>Süper Lig</td>
+            </tr>
+            <tr>
+              <td>22 Eki 2025</td>
+              <td>⚫⚪ Beşiktaş</td>
+              <td>1–2</td>
+              <td>🔴⚫ Gençlerbirliği</td>
+              <td>Süper Lig</td>
+            </tr>
+            <tr>
+              <td>26 Eki 2025</td>
+              <td>🟢 Konyaspor</td>
+              <td>0–2</td>
+              <td>⚫⚪ Beşiktaş</td>
+              <td>Süper Lig</td>
+            </tr>
+            <tr>
+              <td>2 Kas 2025</td>
+              <td>🔵⚫ Kasımpaşa</td>
+              <td>1–1</td>
+              <td>⚫⚪ Beşiktaş</td>
+              <td>Süper Lig</td>
+            </tr>
+            <tr>
+              <td>8 Kas 2025</td>
+              <td>⚫⚪ Beşiktaş</td>
+              <td>2–3</td>
+              <td>🟡🔵 Fenerbahçe</td>
+              <td>Süper Lig</td>
+            </tr>
+            <tr>
+              <td>23 Kas 2025</td>
+              <td>⚫⚪ Beşiktaş</td>
+              <td>1–1</td>
+              <td>🔴⚪ Samsunspor</td>
+              <td>Süper Lig</td>
+            </tr>
+            <tr>
+              <td>30 Kas 2025</td>
+              <td>🔴⚫ Karagümrük</td>
+              <td>0–2</td>
+              <td>⚫⚪ Beşiktaş</td>
+              <td>Süper Lig</td>
+            </tr>
+            <tr>
+              <td>8 Ara 2025</td>
+              <td>⚫⚪ Beşiktaş</td>
+              <td>2-2</td>
+              <td>🔴🟢 Gaziantep FK</td>
+              <td>Süper Lig</td>
+            </tr>
+            <tr>
+              <td>14 Ara 2025</td>
+              <td>🔵🔴 Trabzonspor</td>
+              <td>3-3</td>
+              <td>⚫⚪ Beşiktaş</td>
+              <td>Süper Lig</td>
+            </tr>
+            <tr>
+              <td>21 Ara 2025</td>
+              <td>⚫⚪ Beşiktaş</td>
+              <td>1-0</td>
+              <td>🔵🟢 Çaykur Rizespor</td>
+              <td>Süper Lig</td>
+            </tr>
+
+            <!-- TÜRKİYE KUPASI -->
+            <tr>
+              <td>23 Ara 2025</td>
+              <td>🟡🔵 Fenerbahçe</td>
+              <td>1-2</td>
+              <td>⚫⚪ Beşiktaş</td>
+              <td>Türkiye Kupası (Grup 2/4)</td>
+            </tr>
+            <tr>
+              <td>13 Oca 2026</td>
+              <td>⚫⚪ Beşiktaş</td>
+              <td>vs</td>
+              <td>🟣 Keçiörengücü</td>
+              <td>Türkiye Kupası</td>
+            </tr>
+            <tr>
+              <td>18 Oca 2026</td>
+              <td>⚫⚪ Beşiktaş</td>
+              <td>vs</td>
+              <td>🟠🔵 Kayserispor</td>
+              <td>Türkiye Kupası</td>
+            </tr>
+            <tr>
+              <td>25 Oca 2026</td>
+              <td>🟤⚫ Eyüpspor</td>
+              <td>vs</td>
+              <td>⚫⚪ Beşiktaş</td>
+              <td>Türkiye Kupası</td>
+            </tr>
+            <tr>
+              <td>1 Şub 2026</td>
+              <td>⚫⚪ Beşiktaş</td>
+              <td>vs</td>
+              <td>🟢 Konyaspor</td>
+              <td>Türkiye Kupası (Grup 3/4)</td>
+            </tr>
+            <tr>
+              <td>2 Şub 2026</td>
+              <td>🔴⚫ Kocaelispor</td>
+              <td>vs</td>
+              <td>⚫⚪ Beşiktaş</td>
+              <td>Türkiye Kupası</td>
+            </tr>
+            <tr>
+              <td>8 Şub 2026</td>
+              <td>⚫⚪ Beşiktaş</td>
+              <td>vs</td>
+              <td>🟠🔵 Alanyaspor</td>
+              <td>Türkiye Kupası</td>
+            </tr>
+            <tr>
+              <td>15 Şub 2026</td>
+              <td>⚫🟠 Başakşehir</td>
+              <td>vs</td>
+              <td>⚫⚪ Beşiktaş</td>
+              <td>Türkiye Kupası</td>
+            </tr>
+            <tr>
+              <td>22 Şub 2026</td>
+              <td>⚫⚪ Beşiktaş</td>
+              <td>vs</td>
+              <td>🟡🔴 Göztepe</td>
+              <td>Türkiye Kupası</td>
+            </tr>
+            <tr>
+              <td>1 Mar 2026</td>
+              <td>🔴⚫ Kocaelispor</td>
+              <td>vs</td>
+              <td>⚫⚪ Beşiktaş</td>
+              <td>Türkiye Kupası (Grup 4/4)</td>
+            </tr>
+            <tr>
+              <td>2 Mar 2026</td>
+              <td>⚫⚪ Beşiktaş</td>
+              <td>vs</td>
+              <td>🔵🟢 Rizespor</td>
+              <td>Türkiye Kupası</td>
+            </tr>
+
+            <!-- 2026 LİG DEVAM -->
+            <tr>
+              <td>8 Mar 2026</td>
+              <td>⚫⚪ Beşiktaş</td>
+              <td>vs</td>
+              <td>🟡🔴 Galatasaray</td>
+              <td>Süper Lig</td>
+            </tr>
+            <tr>
+              <td>15 Mar 2026</td>
+              <td>🔴⚫ Gençlerbirliği</td>
+              <td>vs</td>
+              <td>⚫⚪ Beşiktaş</td>
+              <td>Süper Lig</td>
+            </tr>
+            <tr>
+              <td>22 Mar 2026</td>
+              <td>⚫⚪ Beşiktaş</td>
+              <td>vs</td>
+              <td>🔵⚫ Kasımpaşa</td>
+              <td>Süper Lig</td>
+            </tr>
+            <tr>
+              <td>5 Nis 2026</td>
+              <td>🟡🔵 Fenerbahçe</td>
+              <td>vs</td>
+              <td>⚫⚪ Beşiktaş</td>
+              <td>Süper Lig</td>
+            </tr>
+            <tr>
+              <td>12 Nis 2026</td>
+              <td>⚫⚪ Beşiktaş</td>
+              <td>vs</td>
+              <td>🔴🟣 Antalyaspor</td>
+              <td>Süper Lig</td>
+            </tr>
+            <tr>
+              <td>19 Nis 2026</td>
+              <td>🔴⚪ Samsunspor</td>
+              <td>vs</td>
+              <td>⚫⚪ Beşiktaş</td>
+              <td>Süper Lig</td>
+            </tr>
+            <tr>
+              <td>26 Nis 2026</td>
+              <td>⚫⚪ Beşiktaş</td>
+              <td>vs</td>
+              <td>🔴⚫ Karagümrük</td>
+              <td>Süper Lig</td>
+            </tr>
+            <tr>
+              <td>3 May 2026</td>
+              <td>🔴🟢 Gaziantep FK</td>
+              <td>vs</td>
+              <td>⚫⚪ Beşiktaş</td>
+              <td>Süper Lig</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Son Haberler -->
+      <h3 class="section-title" id="homeLatestNewsTitle" data-lang="news_section_title">Son Haberler</h3>
+
+      <div class="grid">
+        <div class="card" style="animation-delay: 0.1s;">
+          <h4 data-lang="news_ole_title">🎯 Ole Gunnar Solskjær Dönemi!</h4>
+          <p><strong data-lang="label_date">Tarih:</strong> 19 Ocak 2025</p>
+          <p style="margin-top: 1rem;" data-lang="news_ole_desc">Manchester United efsanesi, Beşiktaş'ın yeni teknik
+            direktörü oldu. Şampiyonluk hedefiyle yola çıkan "Ole" ile yeni bir sayfa açılıyor!</p>
+        </div>
+
+        <div class="card" style="animation-delay: 0.2s;">
+          <h4 data-lang="news_cup_title">🏆 Türkiye Kupası Zaferi!</h4>
+          <p><strong data-lang="label_final">Final:</strong> Beşiktaş 3-2 Trabzonspor</p>
+          <p style="margin-top: 1rem;" data-lang="news_cup_desc">11. kez Türkiye Kupası'nı kazandık! Al-Musrati'nin son
+            dakika golüyle tarihi bir zafer!</p>
+        </div>
+
+        <div class="card" style="animation-delay: 0.3s;">
+          <h4 data-lang="news_super_title">⚡ Süper Kupa'da Tarihi Skor!</h4>
+          <p><strong data-lang="label_result">Sonuç:</strong> Beşiktaş 5-0 Galatasaray</p>
+          <p style="margin-top: 1rem;" data-lang="news_super_desc">Sezona muhteşem bir başlangıç! Galatasaray karşısında
+            tarihi bir galibiyet ile Süper Kupa bizim!</p>
+        </div>
+
+        <div class="card" style="animation-delay: 0.4s;">
+          <h4 data-lang="news_trans_title">🌟 Yıldız Transferler</h4>
+          <p><strong data-lang="label_season">Sezon:</strong> 2024-2025</p>
+          <p style="margin-top: 1rem;" data-lang="news_trans_desc">Ciro Immobile, Rafa Silva, Gabriel Paulista, Felix
+            Uduokhai, Tammy Abraham gibi dünya yıldızları kadromuza katıldı!</p>
+        </div>
+
+
+        <div class="card" style="animation-delay: 0.5s;">
+          <h4 data-lang="news_stad_title">🏟 Beşiktaş Park</h4>
+          <p><strong data-lang="label_capacity">Kapasite:</strong> 42,445</p>
+          <p style="margin-top: 1rem;" data-lang="news_stad_desc">Stadyum isim sponsorluğu sona erdi. Artık "Beşiktaş
+            Park" adıyla anılıyor. Boğaz manzaralı muhteşem stadyumumuz!</p>
+        </div>
+
+        <div class="card" style="animation-delay: 0.6s;">
+          <h4 data-lang="news_pres_title">👔 Serdal Adalı Başkan</h4>
+          <p><strong data-lang="label_election">Seçim:</strong> 29 Aralık 2024</p>
+          <p style="margin-top: 1rem;" data-lang="news_pres_desc">Yeni başkanımız Serdal Adalı ile Beşiktaş'ın parlak
+            geleceği inşa ediliyor!</p>
+        </div>
+
+        <div class="card" id="news-7" style="animation-delay: 0.7s;">
+          <h4 data-lang="news_ticket_title">🎫 Kombine Satışlarında Rekor</h4>
+          <p><strong data-lang="label_season">Sezon:</strong> 2025-2026</p>
+          <p style="margin-top: 1rem;" data-lang="news_ticket_desc">Yeni sezon kombineleri 24 saat içinde tükendi,
+            Beşiktaş taraftarı yine farkını gösterdi!</p>
+        </div>
+
+        <!-- 8 -->
+        <div class="card" id="news-8" style="animation-delay: 0.8s;">
+          <h4 data-lang="news_store_title">🦅 Kartal Yuvası Yeni Koleksiyon</h4>
+          <p><strong data-lang="label_date">Tarih:</strong> 1 Şubat 2025</p>
+          <p style="margin-top: 1rem;" data-lang="news_store_desc">Kartal Yuvası mağazalarında 2025 özel koleksiyonu
+            satışa çıktı. Forma, sweatshirt ve aksesuarlarla tam bir siyah-beyaz şölen!</p>
+        </div>
+
+        <!-- 9 -->
+
+        <div class="card" id="news-9" style="animation-delay: 0.9s;">
+          <h4 data-lang="news_youth_title">🎓 Altyapıdan 3 Genç Yıldız</h4>
+          <p><strong data-lang="label_announcement">Duyuru:</strong> Genç oyuncular A takıma yükseldi</p>
+          <p style="margin-top: 1rem;" data-lang="news_youth_desc">Altyapımızdan yetişen üç genç oyuncu A takım kamp
+            kadrosuna dahil edildi. Geleceğin yıldızları sahne almaya hazırlanıyor.</p>
+        </div>
+
+
+
+
+        <div class="card" id="news-10" style="animation-delay: 1.0s;">
+          <h4 data-lang="news_sponsor_title">💼 Yeni Ana Sponsorluk Anlaşması</h4>
+          <p><strong data-lang="label_duration">Süre:</strong> 3 Yıl</p>
+          <p style="margin-top: 1rem;" data-lang="news_sponsor_desc">Beşiktaş, yeni ana sponsorluk anlaşmasıyla birlikte
+            finansal açıdan gücüne güç kattı.</p>
+        </div>
+
+        <div class="card" id="news-11" style="animation-delay: 1.1s;">
+          <h4 data-lang="news_day_title">🌍 Dünya Beşiktaşlılar Günü</h4>
+          <p><strong data-lang="label_date">Tarih:</strong> 19 Mart 2025</p>
+          <p style="margin-top: 1rem;" data-lang="news_day_desc">Tüm dünyadaki Beşiktaşlılar aynı anda kutlama yaptı,
+            sosyal medyada milyonlarca etkileşim sağlandı.</p>
+        </div>
+
+        <div class="card" id="news-12" style="animation-delay: 1.2s;">
+          <h4 data-lang="news_app_title">📱 Resmi Mobil Uygulama 2.0</h4>
+          <p><strong data-lang="label_version">Versiyon:</strong> 2.0</p>
+          <p style="margin-top: 1rem;" data-lang="news_app_desc">Beşiktaş mobil uygulamasına canlı istatistikler, anlık
+            bildirimler ve özel taraftar görevleri eklendi.</p>
+        </div>
+
+        <div class="card" id="news-13" style="animation-delay: 1.3s;">
+          <h4 data-lang="news_derby_title">🎟 Derbi Biletleri Tükendi</h4>
+          <p><strong data-lang="label_match">Maç:</strong> Beşiktaş - Fenerbahçe</p>
+          <p style="margin-top: 1rem;" data-lang="news_derby_desc">Derbi biletleri 10 dakika içinde tükendi. Beşiktaş
+            Park'ta nefes kesen bir atmosfer bekleniyor.</p>
+        </div>
+
+        <div class="card" id="news-14" style="animation-delay: 1.4s;">
+          <h4 data-lang="news_launch_title">🎉 Sezon Lansman Gecesi</h4>
+          <p><strong data-lang="label_venue">Mekan:</strong> Beşiktaş Park</p>
+          <p style="margin-top: 1rem;" data-lang="news_launch_desc">2025-26 sezonu için düzenlenen lansman gecesinde
+            yeni forma ve transferler taraftara tanıtıldı.</p>
+        </div>
+
+        <div class="card" id="news-15" style="animation-delay: 1.5s;">
+          <h4 data-lang="news_gk_title">🧤 Kaleci Akademisi Projesi</h4>
+          <p><strong data-lang="label_program">Program:</strong> U14 - U19</p>
+          <p style="margin-top: 1rem;" data-lang="news_gk_desc">Beşiktaş, genç kaleciler için özel bir akademi programı
+            başlattı. Geleceğin file bekçileri burada yetişecek.</p>
+        </div>
+
+        <div class="card" id="news-16" style="animation-delay: 1.6s;">
+          <h4 data-lang="news_tour_title">🏟 Stat Turu Genişletildi</h4>
+          <p><strong data-lang="label_location">Yer:</strong> Beşiktaş Park</p>
+          <p style="margin-top: 1rem;" data-lang="news_tour_desc">Stat turu konseptine soyunma odası deneyimi ve VAR
+            odası ziyareti eklendi.</p>
+        </div>
+
+        <div class="card" id="news-17" style="animation-delay: 1.7s;">
+          <h4 data-lang="news_assoc_title">🤝 Taraftar Dernekleri Buluşması</h4>
+          <p><strong data-lang="label_participation">Katılım:</strong> 50+ Dernek</p>
+          <p style="margin-top: 1rem;" data-lang="news_assoc_desc">Türkiye ve dünyadan Beşiktaş taraftar dernekleri
+            İstanbul'da ortak buluşma gerçekleştirdi.</p>
+        </div>
+
+        <div class="card" id="news-18" style="animation-delay: 1.8s;">
+          <h4 data-lang="news_esport_title">🎮 eSpor Takımından Avrupa Başarısı</h4>
+          <p><strong data-lang="label_branch">Branş:</strong> eFootball & FPS</p>
+          <p style="margin-top: 1rem;" data-lang="news_esport_desc">Beşiktaş eSpor takımı, Avrupa turnuvasında final
+            oynayarak kulübün dijital arenadaki gücünü gösterdi.</p>
+        </div>
+
+        <div class="card" id="news-19" style="animation-delay: 1.9s;">
+          <h4 data-lang="news_digital_title">📊 Dijital Üyelik Rekoru</h4>
+          <p><strong data-lang="label_period">Dönem:</strong> 2025 İlk Çeyrek</p>
+          <p style="margin-top: 1rem;" data-lang="news_digital_desc">Dijital üyelik platformunda 100 binden fazla
+            taraftar aktif hale geldi.</p>
+        </div>
+
+        <div class="card" id="news-20" style="animation-delay: 2.0s;">
+          <h4 data-lang="news_away_title">🚌 Deplasman Organizasyonları</h4>
+          <p><strong data-lang="label_season">Sezon:</strong> 2025-2026</p>
+          <p style="margin-top: 1rem;" data-lang="news_away_desc">Tüm deplasman maçları için resmi taraftar otobüs
+            organizasyonları duyuruldu.</p>
+        </div>
+      </div>
+    </div>
+
+
+
+
+
+
+
+    <!-- Haber Detay Modal -->
+    <div class="news-modal" id="newsModal" aria-hidden="true" role="dialog" aria-label="Haber detayı">
+      <div class="news-modal-backdrop" data-close="1"></div>
+      <div class="news-modal-card" role="document">
+        <button class="news-modal-close" type="button" aria-label="Kapat" data-close="1">✕</button>
+        <div class="news-modal-media">
+          <img id="newsModalImg" alt="Haber görseli" loading="lazy" decoding="async">
+        </div>
+        <div class="news-modal-body">
+          <h3 id="newsModalTitle">Haber Başlığı</h3>
+          <p class="news-modal-meta" id="newsModalMeta"></p>
+          <div class="news-modal-content" id="newsModalContent"></div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- Kulüp -->
+    <div class="page-content" id="kulup">
+      <section class="hero">
+        <h2 data-lang="club_page_title">🏛 Beşiktaş Kulübü Branşları & Tesisler 🏛</h2>
+        <p data-lang="club_page_desc">Kulübümüzün tüm branşları ve evimiz Beşiktaş Park</p>
+      </section>
+
+
+
+
+
+
+      <div class="stats-banner">
+        <div class="stat-box" data-count="16">
+          <div class="stat-value">0</div>
+          <div class="stat-label" data-lang="stat_league">Süper Lig Şampiyonluğu</div>
+        </div>
+        <div class="stat-box" data-count="11">
+          <div class="stat-value">0</div>
+          <div class="stat-label" data-lang="stat_cup">Türkiye Kupası</div>
+        </div>
+        <div class="stat-box" data-count="9">
+          <div class="stat-value">0</div>
+          <div class="stat-label" data-lang="stat_supercup">Süper Kupa</div>
+        </div>
+        <div class="stat-box" data-count="1903">
+          <div class="stat-value">0</div>
+          <div class="stat-label" data-lang="stat_founding">Kuruluş Yılı</div>
+        </div>
+      </div>
+
+
+
+
+
+
+
+
+      <!-- Diğer branşlar -->
+      <h3 class="section-title" data-lang="branch_section_title">Diğer Branşlar</h3>
+      <div class="grid" style="display: flex; flex-wrap: wrap; gap: 20px;">
+        <div class="card"
+          style="flex: 1 1 calc(50% - 10px); border: 1px solid #ccc; padding: 15px; border-radius: 8px;">
+          <img alt="Beşiktaş Erkek Basketbol Takımı" decoding="async" loading="lazy" src="resimler/basketbol-erkek.jpg"
+            style="width: 100%; height: auto; border-radius: 5px; margin-bottom: 10px;" />
+
+
+
+          <h4 data-lang="branch_bball_m_title">🏀 Basketbol (Erkek Takımı)</h4>
+          <p><strong data-lang="label_founded">Kuruluş Yılı:</strong> 1933</p>
+          <p><strong data-lang="label_achievements">Önemli Başarılar:</strong> <span
+              data-lang="branch_bball_m_achieve">Türkiye Ligi Şampiyonluğu (2 Kez), Türkiye Kupası (1 Kez), **FIBA
+              EuroChallenge Kupası (1 Kez - 2012)**, Şu an Alimpiyeviç yönetiminde önemli işler yapmaktadır.</span>
+          </p>
+          <p><strong data-lang="label_level">Düzey:</strong> <span data-lang="branch_bball_m_level">Türkiye Basketbol
+              Süper Ligi (BSL) ve Avrupa kupalarında rekabetçi mücadele vermektedir.</span></p>
+
+
+
+
+          <div class="facility-actions" style="margin-top: 10px; text-align: center;">
+            <a class="branch-link" href="https://bjk.com.tr/tr/brans/2/basketbol.html?fromMobile=true" rel="noopener"
+              style="display: inline-block; padding: 8px 15px; background-color: #000; color: #fff; text-decoration: none; border-radius: 5px; font-size: 0.9em;"
+              target="_blank" data-lang="link_bball_m">
+              🔗 Erkek Basketbol Sayfası
+            </a>
+          </div>
+        </div>
+
+
+
+
+        <div class="card"
+          style="flex: 1 1 calc(50% - 10px); border: 1px solid #ccc; padding: 15px; border-radius: 8px;">
+          <img alt="Beşiktaş Kadın Basketbol Takımı" decoding="async" loading="lazy" src="resimler/basketbol-kadin.jpg"
+            style="width: 100%; height: auto; border-radius: 5px; margin-bottom: 10px;" />
+          <h4 data-lang="branch_bball_w_title">🏀 Basketbol (Kadın Takımı)</h4>
+          <p><strong data-lang="label_founded">Kuruluş Yılı:</strong> 1967</p>
+          <p><strong data-lang="label_achievements">Önemli Başarılar:</strong> <span
+              data-lang="branch_bball_w_achieve">Türkiye Ligi Şampiyonluğu (1 Kez), Türkiye Kupası (1 Kez).</span></p>
+          <p><strong data-lang="label_dev">Gelişim:</strong> <span data-lang="branch_bball_w_level">Kadınlar Basketbol
+              Süper Ligi'nin (KBSL) iddialı ekiplerindendir.</span></p>
+          <div class="facility-actions" style="margin-top: 10px; text-align: center;">
+            <a class="branch-link" href="https://bjk.com.tr/tr/takim/11/" rel="noopener"
+              style="display: inline-block; padding: 8px 15px; background-color: #000; color: #fff; text-decoration: none; border-radius: 5px; font-size: 0.9em;"
+              target="_blank" data-lang="link_bball_w">
+              🔗 Kadın Basketbol Sayfası
+            </a>
+          </div>
+        </div>
+
+        <div class="card"
+          style="flex: 1 1 calc(50% - 10px); border: 1px solid #ccc; padding: 15px; border-radius: 8px;">
+          <img alt="Beşiktaş Erkek Voleybol Takımı" decoding="async" loading="lazy" src="resimler/voleybol-erkek.jpg"
+            style="width: 100%; height: auto; border-radius: 5px; margin-bottom: 10px;" />
+          <h4 data-lang="branch_vball_m_title">🏐 Voleybol (Erkek Takımı)</h4>
+          <p><strong data-lang="label_founded">Kuruluş Yılı:</strong> 1908 (Branş olarak)</p>
+          <p><strong data-lang="label_achievements">Önemli Başarılar:</strong> <span
+              data-lang="branch_vball_m_achieve">Türkiye Erkekler Ligi Şampiyonluğu (2 Kez - Eski Statüde) ve Türkiye
+              Kupası.</span></p>
+          <p><strong data-lang="label_comp">Rekabet:</strong> <span data-lang="branch_vball_m_level">Efeler Ligi'nde
+              mücadele eden A takımıdır.</span></p>
+          <div class="facility-actions" style="margin-top: 10px; text-align: center;">
+            <a class="branch-link" href="https://bjk.com.tr/tr/takim/22/" rel="noopener"
+              style="display: inline-block; padding: 8px 15px; background-color: #000; color: #fff; text-decoration: none; border-radius: 5px; font-size: 0.9em;"
+              target="_blank" data-lang="link_vball_m">
+              🔗 Erkek Voleybol Sayfası
+            </a>
+          </div>
+        </div>
+
+        <div class="card"
+          style="flex: 1 1 calc(50% - 10px); border: 1px solid #ccc; padding: 15px; border-radius: 8px;">
+          <img alt="Beşiktaş Kadın Voleybol Takımı" decoding="async" loading="lazy" src="resimler/voleybol-kadin.jpg"
+            style="width: 100%; height: auto; border-radius: 5px; margin-bottom: 10px;" />
+          <h4 data-lang="branch_vball_w_title">🏐 Voleybol (Kadın Takımı)</h4>
+          <p><strong data-lang="label_founded">Kuruluş Yılı:</strong> 1986</p>
+          <p><strong data-lang="label_achievements">Önemli Başarılar:</strong> <span
+              data-lang="branch_vball_w_achieve">Türkiye Voleybol Sultanlar Ligi veya Kupa Başarılarında
+              dereceler.</span></p>
+          <p><strong data-lang="label_dev">Gelişim:</strong> <span data-lang="branch_vball_w_level">Sultanlar Ligi'nde
+              mücadele veren önemli ekiplerdendir.</span></p>
+          <div class="facility-actions" style="margin-top: 10px; text-align: center;">
+            <a class="branch-link" href="https://bjk.com.tr/tr/takim/21/" rel="noopener"
+              style="display: inline-block; padding: 8px 15px; background-color: #000; color: #fff; text-decoration: none; border-radius: 5px; font-size: 0.9em;"
+              target="_blank" data-lang="link_vball_w">
+              🔗 Kadın Voleybol Sayfası
+            </a>
+          </div>
+        </div>
+
+        <div class="card"
+          style="flex: 1 1 calc(50% - 10px); border: 1px solid #ccc; padding: 15px; border-radius: 8px;">
+          <img alt="Beşiktaş Erkek Hentbol Takımı" decoding="async" loading="lazy" src="resimler/hentbol.jpg"
+            style="width: 100%; height: auto; border-radius: 5px; margin-bottom: 10px;" />
+          <h4 data-lang="branch_handball_title">🤾 Hentbol (Erkek Takımı)</h4>
+          <p><strong data-lang="label_founded">Kuruluş Yılı:</strong> 1978</p>
+          <p><strong data-lang="label_achievements">Önemli Başarılar:</strong> <span
+              data-lang="branch_handball_achieve">Türkiye Süper Ligi'nde **20'den fazla şampiyonluk** ile bu alanda
+              mutlak liderdir (Rekor Sayısı).</span></p>
+          <p><strong data-lang="label_rep">Temsil:</strong> <span data-lang="branch_handball_level">Avrupa kupalarında
+              sürekli yer alan en başarılı branşlardan biridir.</span></p>
+          <div class="facility-actions" style="margin-top: 10px; text-align: center;">
+            <a class="branch-link" href="https://bjk.com.tr/tr/brans/3/hentbol.html?fromMobile=true" rel="noopener"
+              style="display: inline-block; padding: 8px 15px; background-color: #000; color: #fff; text-decoration: none; border-radius: 5px; font-size: 0.9em;"
+              target="_blank" data-lang="link_handball">
+              🔗 Hentbol Sayfası
+            </a>
+          </div>
+        </div>
+
+        <div class="card"
+          style="flex: 1 1 calc(50% - 10px); border: 1px solid #ccc; padding: 15px; border-radius: 8px;">
+          <img alt="Beşiktaş Espor Takımı" decoding="async" loading="lazy" src="resimler/espor.jpg"
+            style="width: 100%; height: auto; border-radius: 5px; margin-bottom: 10px;" />
+          <h4 data-lang="branch_esports_title">🕹️ Espor ve Diğer Amatörler</h4>
+          <p><strong data-lang="label_founded">Kuruluş Yılı:</strong> 2015 (Espor)</p>
+          <p><strong data-lang="label_achievements">Önemli Başarılar:</strong> <span
+              data-lang="branch_esports_achieve">League of Legends'da Türkiye Şampiyonluğu ve önemli turnuva
+              başarıları.</span></p>
+          <p><strong data-lang="label_other">Diğer:</strong> <span data-lang="branch_esports_level">**Güreş, Boks** ve
+              **Masa Tenisi** gibi branşlarda da aktif faaliyetler sürmektedir.</span></p>
+          <div class="facility-actions" style="margin-top: 10px; text-align: center;">
+            <a class="branch-link" href="https://besiktasesports.com/" rel="noopener"
+              style="display: inline-block; padding: 8px 15px; background-color: #000; color: #fff; text-decoration: none; border-radius: 5px; font-size: 0.9em;"
+              target="_blank" data-lang="link_esports">
+              🔗 Espor Sayfası
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tesisler -->
+      <h3 class="section-title" data-lang="facilities_title">Tesisler & Stadyum</h3>
+      <div class="facility-grid">
+
+        <article class="facility-card">
+          <img alt="Tüpraş Stadyumu" class="facility-img" decoding="async" loading="lazy" src="resimler/tupras.jpg" />
+          <div class="facility-content">
+            <h4 data-lang="facility_tupras_title">🏟 Tüpraş Stadyumu</h4>
+            <p class="facility-meta" data-lang="facility_tupras_meta">Dolmabahçe – Beşiktaş, İstanbul</p>
+            <p data-lang="facility_tupras_desc">Beşiktaş'ın mabedi. Boğaz manzaralı, modern ve akıllı stadyum.</p>
+            <div class="facility-actions">
+              <span class="facility-tag" data-lang="tag_football_a">Futbol A Takım</span>
+              <a class="facility-map-link" href="https://www.google.com/maps/search/?api=1&query=Vodafone+Park"
+                rel="noopener" target="_blank" data-lang="btn_view_map">
+                📍 Haritada Gör
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="facility-card">
+          <img alt="BJK İnönü Stadyumu" class="facility-img" decoding="async" loading="lazy" src="resimler/inonu.jpg" />
+          <div class="facility-content">
+            <h4 data-lang="facility_inonu_title">🏛️ BJK İnönü Stadyumu (Eski)</h4>
+            <p class="facility-meta" data-lang="facility_inonu_meta">Beşiktaş, İstanbul</p>
+            <p data-lang="facility_inonu_desc">2013 yılında yıkılarak yerine Tüpraş Stadyumu inşa edilen, Beşiktaş'ın
+              uzun yıllar boyunca ev sahipliğini yapmış olan tarihi stadyum.</p>
+            <div class="facility-actions">
+              <span class="facility-tag" data-lang="tag_history_symbol">Tarih & Sembolik Değer</span>
+              <a class="facility-map-link" href="https://maps.app.goo.gl/42yrWGfj31n254zg6" rel="noopener"
+                target="_blank" data-lang="btn_view_location">
+                📍 Mevcut Konumu Gör
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="facility-card">
+          <img alt="Nevzat Demir Tesisleri" class="facility-img" decoding="async" loading="lazy"
+            src="resimler/nevzat-demir.jpg" />
+          <div class="facility-content">
+            <h4 data-lang="facility_nevzat_title">🏋️ Nevzat Demir Tesisleri</h4>
+            <p class="facility-meta" data-lang="facility_nevzat_meta">Çekmeköy – İstanbul</p>
+            <p data-lang="facility_nevzat_desc">Futbol A Takımı ve altyapı için modern antrenman sahaları, fitness ve
+              konaklama alanları.</p>
+            <div class="facility-actions">
+              <span class="facility-tag" data-lang="tag_training_center">Antrenman Merkezi</span>
+              <a class="facility-map-link" href="https://www.google.com/maps/search/?api=1&query=Nevzat+Demir+Tesisleri"
+                rel="noopener" target="_blank" data-lang="btn_view_map">
+                📍 Haritada Gör
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="facility-card">
+          <img alt="Fulya Hakkı Yeten Tesisleri" class="facility-img" decoding="async" loading="lazy"
+            src="resimler/fulya.jpg" />
+          <div class="facility-content">
+            <h4 data-lang="facility_fulya_title">⚽ Fulya Hakkı Yeten Tesisleri</h4>
+            <p class="facility-meta" data-lang="facility_fulya_meta">Fulya – Beşiktaş, İstanbul</p>
+            <p data-lang="facility_fulya_desc">Altyapı maçları ve kadın futbol takımı için kullanılan önemli tesis.
+            </p>
+            <div class="facility-actions">
+              <span class="facility-tag" data-lang="tag_youth_women">Altyapı & Kadın Futbol</span>
+              <a class="facility-map-link"
+                href="https://www.google.com/maps/search/?api=1&query=Fulya+Hakkı+Yeten+Tesisleri" rel="noopener"
+                target="_blank" data-lang="btn_view_map">
+                📍 Haritada Gör
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="facility-card">
+          <img alt="BJK Akatlar Spor Kompleksi" class="facility-img" decoding="async" loading="lazy"
+            src="resimler/akatlar.jpg" />
+          <div class="facility-content">
+            <h4 data-lang="facility_akatlar_title">🏀 BJK Akatlar Spor Kompleksi</h4>
+            <p class="facility-meta" data-lang="facility_akatlar_meta">Akatlar – Beşiktaş, İstanbul</p>
+            <p data-lang="facility_akatlar_desc">Basketbol ve Voleybol takımlarının iç saha maçlarını oynadığı çok
+              amaçlı spor kompleksi.</p>
+            <div class="facility-actions">
+              <span class="facility-tag" data-lang="tag_basketball_volleyball">Basketbol & Voleybol</span>
+              <a class="facility-map-link" href="https://maps.app.goo.gl/P417x5qL8QXycgFs5" rel="noopener"
+                target="_blank" data-lang="btn_view_map">
+                📍 Haritada Gör
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="facility-card">
+          <img alt="Kartal Yuvası Mağazaları" class="facility-img" decoding="async" loading="lazy"
+            src="resimler/kartal-yuvası.jpg" />
+          <div class="facility-content">
+            <h4 data-lang="facility_store_title">🛍️ Kartal Yuvası Mağazaları</h4>
+            <p class="facility-meta" data-lang="facility_store_meta">Çeşitli Lokasyonlar</p>
+            <p data-lang="facility_store_desc">Beşiktaş JK'nın resmi lisanslı ürünlerinin satıldığı, kulübe gelir
+              sağlayan mağazalar zinciri.</p>
+            <div class="facility-actions">
+              <span class="facility-tag" data-lang="tag_official_products">Resmi Ürünler & Lisanslı</span>
+              <a class="facility-map-link" href="https://maps.app.goo.gl/2rZaXDLMKrBynqXQ8" rel="noopener"
+                target="_blank" data-lang="btn_find_store">
+                📍 Yakın Şubeyi Bul
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="facility-card">
+          <img alt="Beşiktaş JK Müzesi" class="facility-img" decoding="async" loading="lazy" src="resimler/muze.webp" />
+          <div class="facility-content">
+            <h4 data-lang="facility_museum_title">🏆 Beşiktaş JK Müzesi</h4>
+            <p class="facility-meta" data-lang="facility_museum_meta">Tüpraş Stadyumu İçi, Beşiktaş, İstanbul</p>
+            <p data-lang="facility_museum_desc">Türkiye'nin en büyük spor müzelerinden biri olup, kulübün kuruluşundan
+              günümüze kadar kazandığı kupaları, formaları ve tarihi anıları sergiler.</p>
+            <div class="facility-actions">
+              <span class="facility-tag" data-lang="tag_history_cups">Tarih & Kupalar</span>
+              <a class="facility-map-link" href="https://maps.app.goo.gl/xzwFXB82QCkbKYxG8" rel="noopener"
+                target="_blank" data-lang="btn_museum_directions">
+                📍 Müzeye Yol Tarifi
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="facility-card">
+          <img alt="İstanbul Boğazı ve Beşiktaş Sahili" class="facility-img" decoding="async" loading="lazy"
+            src="resimler/bogaz.jpg" />
+          <div class="facility-content">
+            <h4 data-lang="facility_bosphorus_title">🌊 İstanbul Boğazı (Kartalın Uçuşu)</h4>
+            <p class="facility-meta" data-lang="facility_bosphorus_meta">Beşiktaş Sahili, İstanbul</p>
+            <p data-lang="facility_bosphorus_desc">Asya ve Avrupa'yı ayıran, Beşiktaş'ın kültürel ve coğrafi
+              kimliğinin
+              ayrılmaz bir parçası olan muhteşem su yolu. Stadyuma yakınlığı ile bilinir.</p>
+            <div class="facility-actions">
+              <span class="facility-tag" data-lang="tag_symbol_view">Doğal Sembol & Manzara</span>
+              <a class="facility-map-link" href="https://maps.google.com/link_to_akatlar_map" rel="noopener"
+                target="_blank" data-lang="btn_view_coast">
+                📍 Sahili İncele
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Stadyum bilgi kutusu -->
+      <h5 class="section-title" data-lang="stadium_info_title">Beşiktaş - Park (Evimiz)</h5>
+      <div class="stadium-gallery" style="display: flex; gap: 10px; margin-top: 20px;">
+        <figure style="flex: 1;">
+          <img alt="Beşiktaş Park Drone Açısı" decoding="async" loading="lazy" src="resimler/drone.jpg"
+            style="width: 100%; height: auto; border-radius: 8px;" />
+          <figcaption style="text-align: center; font-size: 0.9em; color: #555;" data-lang="cap_drone">🦅 Drone
+            Açısından Görünüm</figcaption>
+        </figure>
+        <figure style="flex: 1;">
+          <img alt="Beşiktaş Park Akşam Görünümü" decoding="async" loading="lazy" src="resimler/aksam.jpg"
+            style="width: 100%; height: auto; border-radius: 8px;" />
+          <figcaption style="text-align: center; font-size: 0.9em; color: #555;" data-lang="cap_night">💡 Işıklar
+            Altında Akşam Hali</figcaption>
+        </figure>
+        <figure style="flex: 1;">
+          <img alt="Beşiktaş Park Boğaz Manzaralı" decoding="async" loading="lazy" src="resimler/besiktas-bogaz.jpg"
+            style="width: 100%; height: auto; border-radius: 8px;" />
+          <figcaption style="text-align: center; font-size: 0.9em; color: #555;" data-lang="cap_bosphorus">🌊 Eşsiz
+            Boğaz Manzaralı Konum</figcaption>
+        </figure>
+      </div>
+
+      <h3 class="section-title" data-lang="jersey_section_title">2025-2026 Sezonu Formaları</h3>
+      <div class="jerseys-card">
+        <div class="jersey-gallery" style="display: flex; flex-wrap: wrap; gap: 15px; justify-content: space-between;">
+          <figure style="flex-basis: calc(25% - 12px); text-align: center;">
+            <img alt="2026 İç Saha Forması" decoding="async" loading="lazy" src="resimler/ic-saha.jpg"
+              style="width: 100%; height: auto; border-radius: 8px; border: 1px solid #ddd;" />
+            <figcaption style="margin-top: 5px; font-weight: bold; color: #1a1a1a;" data-lang="jersey_home_cap">
+              2025-26
+              İç Saha</figcaption>
+            <p style="font-size: 0.85em; color: #555; margin-top: 2px;" data-lang="jersey_home_desc">Geleneksel Siyah
+              Beyaz Çizgili Ana Forma.</p>
+          </figure>
+          <figure style="flex-basis: calc(25% - 12px); text-align: center;">
+            <img alt="2026 Deplasman Forması" decoding="async" loading="lazy" src="resimler/deplasman.jpg"
+              style="width: 100%; height: auto; border-radius: 8px; border: 1px solid #ddd;" />
+            <figcaption style="margin-top: 5px; font-weight: bold; color: #1a1a1a;" data-lang="jersey_away_cap">
+              2025-26
+              Deplasman</figcaption>
+            <p style="font-size: 0.85em; color: #555; margin-top: 2px;" data-lang="jersey_away_desc">Dış Saha Maçları
+              İçin Tercih Edilen Forma.</p>
+          </figure>
+          <figure style="flex-basis: calc(25% - 12px); text-align: center;">
+            <img alt="2026 Üçüncü Forma" decoding="async" loading="lazy" src="resimler/ucuncu.jpg"
+              style="width: 100%; height: auto; border-radius: 8px; border: 1px solid #ddd;" />
+            <figcaption style="margin-top: 5px; font-weight: bold; color: #1a1a1a;" data-lang="jersey_third_cap">
+              2025-26
+              Üçüncü</figcaption>
+            <p style="font-size: 0.85em; color: #555; margin-top: 2px;" data-lang="jersey_third_desc">Alternatif veya
+              Avrupa Maçları Forması.</p>
+          </figure>
+          <figure style="flex-basis: calc(25% - 12px); text-align: center;">
+            <img alt="2026 Dördüncü Forma" decoding="async" loading="lazy" src="resimler/dorduncu.jpg"
+              style="width: 100%; height: auto; border-radius: 8px; border: 1px solid #ddd;" />
+            <figcaption style="margin-top: 5px; font-weight: bold; color: #1a1a1a;" data-lang="jersey_fourth_cap">
+              2025-26 Dördüncü</figcaption>
+            <p style="font-size: 0.85em; color: #555; margin-top: 2px;" data-lang="jersey_fourth_desc">Özel Durumlar
+              İçin Ek Forma.</p>
+          </figure>
+          <figure style="flex-basis: calc(25% - 12px); text-align: center; margin-top: 15px;">
+            <img alt="2026 Dördüncü Forma V2" decoding="async" loading="lazy" src="resimler/dorduncu-v2.jpg"
+              style="width: 100%; height: auto; border-radius: 8px; border: 1px solid #ddd;" />
+            <figcaption style="margin-top: 5px; font-weight: bold; color: #1a1a1a;" data-lang="jersey_fourth_v2_cap">
+              2025-26 Dördüncü V2</figcaption>
+            <p style="font-size: 0.85em; color: #555; margin-top: 2px;" data-lang="jersey_fourth_v2_desc">Farklı Renk
+              Paletine Sahip Alternatif Tasarım.</p>
+          </figure>
+          <figure style="flex-basis: calc(25% - 12px); text-align: center; margin-top: 15px;">
+            <img alt="2026 Kaleci Forması 1" decoding="async" loading="lazy" src="resimler/kaleci-1.jpg"
+              style="width: 100%; height: auto; border-radius: 8px; border: 1px solid #ddd;" />
+            <figcaption style="margin-top: 5px; font-weight: bold; color: #1a1a1a;" data-lang="jersey_gk1_cap">2025-26
+              Kaleci 1</figcaption>
+            <p style="font-size: 0.85em; color: #555; margin-top: 2px;" data-lang="jersey_gk1_desc">Birinci Kaleci
+              Kıyafeti (Yeşil).</p>
+          </figure>
+          <figure style="flex-basis: calc(25% - 12px); text-align: center; margin-top: 15px;">
+            <img alt="2026 Kaleci Forması 2" decoding="async" loading="lazy" src="resimler/kaleci-2.jpg"
+              style="width: 100%; height: auto; border-radius: 8px; border: 1px solid #ddd;" />
+            <figcaption style="margin-top: 5px; font-weight: bold; color: #1a1a1a;" data-lang="jersey_gk2_cap">2025-26
+              Kaleci 2</figcaption>
+            <p style="font-size: 0.85em; color: #555; margin-top: 2px;" data-lang="jersey_gk2_desc">İkinci Kaleci
+              Kıyafeti (Mavi).</p>
+          </figure>
+          <figure style="flex-basis: calc(25% - 12px); text-align: center; margin-top: 15px;">
+            <img alt="2026 Kaleci Forması 2" decoding="async" loading="lazy" src="resimler/kaleci-3.jpg"
+              style="width: 100%; height: auto; border-radius: 8px; border: 1px solid #ddd;" />
+            <figcaption style="margin-top: 5px; font-weight: bold; color: #1a1a1a;" data-lang="jersey_gk3_cap">2025-26
+              Kaleci 3</figcaption>
+            <p style="font-size: 0.85em; color: #555; margin-top: 2px;" data-lang="jersey_gk3_desc">Üçüncü Kaleci
+              Kıyafeti (Yeşil).</p>
+          </figure>
+          <figure style="flex-basis: calc(25% - 12px);"></figure>
+        </div>
+        <div class="facility-actions" style="margin-top: 30px; text-align: center;">
+          <a class="facility-map-link"
+            href="http://kartalyuvasi.com.tr/?srsltid=AfmBOop8QdU-XaWjDpkDSzqmevn76wzf4kY5V3Cx7FUYP5estImRD8_E"
+            rel="noopener"
+            style="display: inline-block; padding: 10px 20px; background-color: #000; color: #fff; text-decoration: none; border-radius: 5px;"
+            target="_blank" data-lang="btn_shop_now">
+            🛒 Kartal Yuvası'ndan Satın Alabilirsiniz
+          </a>
+        </div>
+      </div>
+
+      <h3 class="section-title" data-lang="fans_section_title">🦅 Taraftar</h3>
+      <div class="taraftar-galeri" style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: flex-start;">
+        <figure
+          style="flex-basis: calc(25% - 15px); text-align: center; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">
+          <img alt="Beşiktaş Taraftar Görüntüsü 1" decoding="async" loading="lazy" src="resimler/taraftar1.jpg"
+            style="width: 100%; height: auto; border-radius: 5px; margin-bottom: 8px;" />
+          <figcaption style="font-size: 0.9em; color: #333;" data-lang="fan_cap_toy">Depremde Oyuncak Atma Anı
+          </figcaption>
+        </figure>
+        <figure
+          style="flex-basis: calc(25% - 15px); text-align: center; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">
+          <img alt="Beşiktaş Taraftar Görüntüsü 2" decoding="async" loading="lazy" src="resimler/taraftar2.png"
+            style="width: 100%; height: auto; border-radius: 5px; margin-bottom: 8px;" />
+          <figcaption style="font-size: 0.9em; color: #333;" data-lang="fan_cap_flags">Bayraklarla Tribün Coşkusu
+          </figcaption>
+        </figure>
+        <figure
+          style="flex-basis: calc(25% - 15px); text-align: center; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">
+          <img alt="Beşiktaş Taraftar Görüntüsü 3" decoding="async" loading="lazy" src="resimler/taraftar3.png"
+            style="width: 100%; height: auto; border-radius: 5px; margin-bottom: 8px;" />
+          <figcaption style="font-size: 0.9em; color: #333;" data-lang="fan_cap_flares">Meşalelerle Destek
+          </figcaption>
+        </figure>
+        <figure
+          style="flex-basis: calc(25% - 15px); text-align: center; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">
+          <img alt="Beşiktaş Taraftar Görüntüsü 4" decoding="async" loading="lazy" src="resimler/taraftar4.png"
+            style="width: 100%; height: auto; border-radius: 5px; margin-bottom: 8px;" />
+          <figcaption style="font-size: 0.9em; color: #333;" data-lang="fan_cap_choreo">Pankart ve Koreografi
+          </figcaption>
+        </figure>
+        <figure
+          style="flex-basis: calc(25% - 15px); text-align: center; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">
+          <img alt="Beşiktaş Taraftar Görüntüsü 5" decoding="async" loading="lazy" src="resimler/taraftar5.png"
+            style="width: 100%; height: auto; border-radius: 5px; margin-bottom: 8px;" />
+          <figcaption style="font-size: 0.9em; color: #333;" data-lang="fan_cap_boat">Boğaz'da Kutlama Teknesi
+          </figcaption>
+        </figure>
+        <figure
+          style="flex-basis: calc(25% - 15px); text-align: center; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">
+          <img alt="Beşiktaş Taraftar Görüntüsü 6" decoding="async" loading="lazy" src="resimler/taraftar6.png"
+            style="width: 100%; height: auto; border-radius: 5px; margin-bottom: 8px;" />
+          <figcaption style="font-size: 0.9em; color: #333;" data-lang="fan_cap_champ">Şampiyonluk Kutlaması
+          </figcaption>
+        </figure>
+        <figure
+          style="flex-basis: calc(25% - 15px); text-align: center; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">
+          <img alt="Beşiktaş Taraftar Görüntüsü 7" decoding="async" loading="lazy" src="resimler/taraftar7.png"
+            style="width: 100%; height: auto; border-radius: 5px; margin-bottom: 8px;" />
+          <figcaption style="font-size: 0.9em; color: #333;" data-lang="fan_cap_bosphorus_champ">Boğazda Şampiyonluk
+          </figcaption>
+        </figure>
+        <figure
+          style="flex-basis: calc(25% - 15px); text-align: center; border: 1px solid #ddd; border-radius: 8px; padding: 10px;">
+          <img alt="Beşiktaş Taraftar Görüntüsü 8" decoding="async" loading="lazy" src="resimler/taraftar8.png"
+            style="width: 100%; height: auto; border-radius: 5px; margin-bottom: 8px;" />
+          <figcaption style="font-size: 0.9em; color: #333;"></figcaption>
+        </figure>
+      </div>
+    </div>
+
+
+
+    <!-- Efsaneler -->
+    <div class="page-content" id="efsaneler">
+      <section class="hero">
+        <div class="search-container">
+          <input class="search-input" id="legendSearch" placeholder="Efsane ara..." type="text" />
+          <span class="search-icon">🔍</span>
+          <div class="search-results" id="legendSearchResults"></div>
+        </div>
+        <h2 data-lang="legends_hero_title">⭐ Beşiktaş Efsaneleri ⭐</h2>
+        <p data-lang="legends_hero_desc">Kulübümüzün tarihine altın harflerle adını yazdıran kahramanlar</p>
+      </section>
+
+      <div class="stats-banner">
+        <div class="stat-box">
+          <div class="stat-value">482</div>
+          <div class="stat-label" data-lang="stat_riza">Rıza Çalımbay Maç Rekoru</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-value">220+</div>
+          <div class="stat-label" data-lang="stat_kings">Gol Kralı Oyuncular</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-value">16</div>
+          <div class="stat-label" data-lang="stat_titles">Türkiye Ligi Şampiyonluğu</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-value">100. Yıl</div>
+          <div class="stat-label" data-lang="stat_100th">Unutulmaz Şampiyonluk</div>
+        </div>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <h4 data-lang="name_seba">👑 Süleyman Seba - Onursal Başkan</h4>
+          <img alt="Süleyman Seba" class="oyuncu-resmi" decoding="async" loading="lazy" src="resimler/seba.jpg" />
+          <p><strong data-lang="label_task">Görev:</strong> <span data-lang="role_president">Başkan</span></p>
+          <p><strong data-lang="label_period">Dönem:</strong> 1984-2000</p>
+          <p><strong data-lang="label_success">Başarı:</strong> <span data-lang="success_seba">5 Süper Lig
+              Şampiyonluğu</span></p>
+          <p style="margin-top: 1rem;" data-lang="desc_seba">Beşiktaş'ın en büyük efsanesi. "İyi insan olmadan iyi
+            Beşiktaşlı olunmaz" ilkesiyle kulübü modernleşmiş ve centilmenlik ruhuyla yönetmiştir.</p>
+        </div>
+
+        <div class="card">
+          <h4 data-lang="name_gunes">👨‍🏫 Şenol Güneş - Profesör</h4>
+          <img alt="Şenol Güneş" class="oyuncu-resmi" decoding="async" loading="lazy" src="resimler/gunes.jpg" />
+          <p><strong data-lang="label_task">Görev:</strong> <span data-lang="role_coach">Teknik Direktör</span></p>
+          <p><strong data-lang="label_period">Dönem:</strong> 2015-2019, 2022-2023</p>
+          <p><strong data-lang="label_success">Başarı:</strong> <span data-lang="success_gunes">Üst Üste 2
+              Şampiyonluk</span></p>
+          <p style="margin-top: 1rem;" data-lang="desc_gunes">Beşiktaş'a en estetik futbolunu oynatan teknik adam.
+            Şampiyonlar Ligi'nde namağlup gruptan çıkma başarısı göstererek tarih yazmıştır.</p>
+        </div>
+
+        <div class="card">
+          <h4 data-lang="name_orman">🏗 Fikret Orman - Stat Mimarı</h4>
+          <img alt="Fikret Orman" class="oyuncu-resmi" decoding="async" loading="lazy" src="resimler/orman.jpg" />
+          <p><strong data-lang="label_task">Görev:</strong> <span data-lang="role_president">Başkan</span></p>
+          <p><strong data-lang="label_period">Dönem:</strong> 2012-2019</p>
+          <p><strong data-lang="label_success">Başarı:</strong> <span data-lang="success_orman">Vodafone Park ve 2
+              Şampiyonluk</span></p>
+          <p style="margin-top: 1rem;" data-lang="desc_orman">"Feda" döneminden sonra kulübü ayağa kaldıran, yeni stadı
+            inşa eden ve takımı üst üste şampiyonluklara taşıyan başkan.</p>
+        </div>
+
+        <div class="card">
+          <h4 data-lang="name_q7">🔥 Ricardo Quaresma - Q7</h4>
+          <img alt="Ricardo Quaresma" class="oyuncu-resmi" decoding="async" loading="lazy"
+            src="resimler/quaresma.jpg" />
+          <p><strong data-lang="label_pos">Pozisyon:</strong> <span data-lang="pos_rw">Sağ Kanat</span></p>
+          <p><strong data-lang="label_period">Dönem:</strong> 2010-2012, 2015-2019</p>
+          <p><strong data-lang="label_matches">Maç Sayısı:</strong> 227</p>
+          <p style="margin-top: 1rem;" data-lang="desc_q7">"Trivela" ustası. Beşiktaş taraftarının en çok sevdiği
+            yabancı oyunculardan biri. Sihirli çalımları ve spektaküler golleriyle kulübün iki şampiyonluğunda büyük rol
+            oynadı.</p>
+        </div>
+
+        <div class="card">
+          <h4 data-lang="name_seref">⚡ Şeref Görkey - Büyük Kaptan</h4>
+          <img alt="Şeref Görkey" class="oyuncu-resmi" decoding="async" loading="lazy"
+            src="resimler/seref-gorkey.jpg" />
+          <p><strong data-lang="label_pos">Pozisyon:</strong> <span data-lang="pos_fwd">Forvet</span></p>
+          <p><strong data-lang="label_period">Dönem:</strong> 1930-1951</p>
+          <p><strong data-lang="label_goals">Gol Sayısı:</strong> 312</p>
+          <p style="margin-top: 1rem;" data-lang="desc_seref">Beşiktaş'ın efsane kaptanı ve gelmiş geçmiş en büyük
+            golcülerinden. Kulübün simgelerinden biri. 11 yıl boyunca kaptanlık yaptı.</p>
+        </div>
+
+        <div class="card">
+          <h4 data-lang="name_hakki">🎯 Hakkı Yeten - Baba Hakkı</h4>
+          <img alt="Hakkı Yeten" class="oyuncu-resmi" decoding="async" loading="lazy" src="resimler/hakki-yeten.jpg" />
+          <p><strong data-lang="label_pos">Pozisyon:</strong> <span data-lang="pos_mid_fwd">Orta Saha / Forvet</span>
+          </p>
+          <p><strong data-lang="label_period">Dönem:</strong> 1926-1948</p>
+          <p><strong data-lang="label_goals">Gol Sayısı:</strong> 371</p>
+          <p style="margin-top: 1rem;" data-lang="desc_hakki">Beşiktaş'ın kurucu ruhu, efsanevi kaptanı ve onursal
+            başkanı. "Baba Hakkı" olarak anılır ve Beşiktaş tarihinin en saygın ismidir.</p>
+        </div>
+
+        <div class="card">
+          <h4 data-lang="name_metin">🦅 Metin Tekin - Sarı Fırtına</h4>
+          <img alt="Metin Tekin" class="oyuncu-resmi" decoding="async" loading="lazy" src="resimler/metin-tekin.jpg" />
+          <p><strong data-lang="label_pos">Pozisyon:</strong> <span data-lang="pos_winger">Kanat</span></p>
+          <p><strong data-lang="label_period">Dönem:</strong> 1982-1996</p>
+          <p><strong data-lang="label_matches">Maç Sayısı:</strong> 394</p>
+          <p style="margin-top: 1rem;" data-lang="desc_metin">Beşiktaş'ın efsane üçlüsü Metin-Ali-Feyyaz'ın kanat
+            oyuncusu. Hızı, çalımları ve golleriyle unutulmaz maçlara imza attı.</p>
+        </div>
+
+        <div class="card">
+          <h4 data-lang="name_riza">🎖 Rıza Çalımbay - Atom Karınca</h4>
+          <img alt="Rıza Çalımbay" class="oyuncu-resmi" decoding="async" loading="lazy" src="resimler/riza.jpg" />
+          <p><strong data-lang="label_pos">Pozisyon:</strong> <span data-lang="pos_rb_mid">Sağ Bek / Orta Saha</span>
+          </p>
+          <p><strong data-lang="label_period">Dönem:</strong> 1980-1996</p>
+          <p><strong data-lang="label_matches">Maç Sayısı:</strong> 482 (Rekor)</p>
+          <p style="margin-top: 1rem;" data-lang="desc_riza">Beşiktaş formasıyla en çok maça çıkan oyuncu. Enerjisi ve
+            bitmek bilmeyen mücadelesiyle "Atom Karınca" lakabını aldı. Sadakatin sembolü.</p>
+        </div>
+
+        <div class="card">
+          <h4 data-lang="name_feyyaz">⚽ Feyyaz Uçar - Kobra</h4>
+          <img alt="Feyyaz Uçar" class="oyuncu-resmi" decoding="async" loading="lazy" src="resimler/feyyaz.jpg" />
+          <p><strong data-lang="label_pos">Pozisyon:</strong> <span data-lang="pos_fwd">Forvet</span></p>
+          <p><strong data-lang="label_period">Dönem:</strong> 1982-1994</p>
+          <p><strong data-lang="label_goals">Gol Sayısı:</strong> 203</p>
+          <p style="margin-top: 1rem;" data-lang="desc_feyyaz">Metin-Ali-Feyyaz üçlüsünün en golcüsü. Soğukkanlı
+            bitiriciliği nedeniyle "Kobra" lakabını aldı. Kulüp tarihinin en çok gol atan isimlerinden.</p>
+        </div>
+
+        <div class="card">
+          <h4 data-lang="name_atiba">💪 Atiba Hutchinson - Kaptan</h4>
+          <img alt="Atiba Hutchinson" class="oyuncu-resmi" decoding="async" loading="lazy" src="resimler/atiba.jpg" />
+          <p><strong data-lang="label_pos">Pozisyon:</strong> <span data-lang="pos_mid">Orta Saha</span></p>
+          <p><strong data-lang="label_period">Dönem:</strong> 2013-2023</p>
+          <p><strong data-lang="label_matches">Maç Sayısı:</strong> 334</p>
+          <p style="margin-top: 1rem;" data-lang="desc_atiba">Kanadalı süper yıldız. Uzun yıllar Beşiktaş forması giydi
+            ve takımın kaptanı oldu. Profesyonelliğiyle tarihe geçti.</p>
+        </div>
+
+        <div class="card">
+          <h4 data-lang="name_necip">🛡 Necip Uysal - Sadakat</h4><img src="resimler/necip.jpg" class="oyuncu-resmi">
+          <p><strong data-lang="label_pos">Pozisyon:</strong> Stoper / Orta Saha</p>
+          <p><strong data-lang="label_period">Dönem:</strong> 2007-...</p>
+          <p style="margin-top: 1rem;" data-lang="desc_necip">Beşiktaş altyapısından yetişen ve kulübe en uzun süre
+            hizmet eden aktif oyunculardan. Takımın jokeri.</p>
+        </div>
+
+        <div class="card">
+          <h4 data-lang="name_ibrahim">🎖 İbrahim Üzülmez - Deli İbo</h4><img src="resimler/ibrahim-uzulmez.jpg"
+            class="oyuncu-resmi">
+          <p style="margin-top: 1rem;" data-lang="desc_ibrahim">Sahadaki bitmek bilmeyen hırsı ve mücadelesiyle
+            taraftarın gönlünde taht kurdu.</p>
+        </div>
+
+        <div class="card">
+          <h4 data-lang="name_pepe">🛡 Pepe - Savunma Generali</h4><img src="resimler/pepe.jpg" class="oyuncu-resmi">
+          <p style="margin-top: 1rem;" data-lang="desc_pepe">Kısa sürede Beşiktaş savunmasının lideri oldu. Disiplini ve
+            gücüyle takıma değer kattı.</p>
+        </div>
+
+        <div class="card">
+          <h4 data-lang="name_guti">👑 Guti Hernández - El Maestro</h4><img src="resimler/guti.jpg"
+            class="oyuncu-resmi">
+          <p style="margin-top: 1rem;" data-lang="desc_guti">Real Madrid'in efsanevi 14 numarası. Pasları ve oyun
+            zekasıyla unutulmaz anlar yaşattı.</p>
+        </div>
+
+        <div class="card">
+          <h4 data-lang="name_gomez">🎯 Mario Gomez - Süper Mario</h4><img src="resimler/gomez.jpg"
+            class="oyuncu-resmi">
+          <p style="margin-top: 1rem;" data-lang="desc_gomez">Şampiyonluğun mimarlarından. 26 gol atarak gol kralı oldu
+            ve takımı şampiyonluğa taşıdı.</p>
+        </div>
+
+        <div class="card">
+          <h4 data-lang="name_fabri">🧤 Fabri - Gözyaşları</h4><img src="resimler/fabri.jpg" class="oyuncu-resmi">
+          <p style="margin-top: 1rem;" data-lang="desc_fabri">Şampiyonluk sezonlarının kilit ismi. İnanılmaz refleksleri
+            ve kurtarışlarıyla sevildi.</p>
+        </div>
+
+        <div class="card">
+          <h4 data-lang="name_ghezzal">🪄 Rachid Ghezzal - Sihirbaz</h4><img src="resimler/ghezzal.jpg"
+            class="oyuncu-resmi">
+          <p style="margin-top: 1rem;" data-lang="desc_ghezzal">Çifte şampiyonluk sezonunda asist kralı oldu. Sol
+            ayağıyla yaptığı sihirli ortalarla beyni oldu.</p>
+        </div>
+
+        <div class="card">
+          <h4 data-lang="name_demba">🔥 Demba Ba - Omuz Omuza</h4><img src="resimler/demba-ba.jpg" class="oyuncu-resmi">
+          <p style="margin-top: 1rem;" data-lang="desc_demba">Senegalli golcü, attığı kritik goller ve sempatik
+            tavırlarıyla taraftarın sevgilisi oldu.</p>
+        </div>
+
+        <div class="card">
+          <h4 data-lang="name_bobo">🦁 Bobô - Brezilya Gücü</h4><img src="resimler/bobo.jpg" class="oyuncu-resmi">
+          <p style="margin-top: 1rem;" data-lang="desc_bobo">Güçlü ve istikrarlı Brezilyalı forvet. "Kara Kartallar"
+            tarihine adını yazdırdı.</p>
+        </div>
+
+        <div class="card">
+          <h4 data-lang="name_amokachi">🇳🇬 Daniel Amokachi - Kara Tren</h4><img src="resimler/amokachi.jpg"
+            class="oyuncu-resmi">
+          <p style="margin-top: 1rem;" data-lang="desc_amokachi">Hızı ve bitmek bilmeyen enerjisiyle "Kara Tren"
+            lakabını aldı.</p>
+        </div>
+
+        <div class="card">
+          <h4 data-lang="name_nouma">🇫🇷 Pascal Nouma - Haylaz Çocuk</h4><img src="resimler/nouma.jpg"
+            class="oyuncu-resmi">
+          <p style="margin-top: 1rem;" data-lang="desc_nouma">Sahadaki tutkusu ve taraftarla kurduğu inanılmaz bağ ile
+            efsaneleşti.</p>
+        </div>
+
+        <div class="card">
+          <h4 data-lang="name_ozyakup">👑 Oğuzhan Özyakup - Ozi</h4><img src="resimler/oguzhan.jpg"
+            class="oyuncu-resmi">
+          <p style="margin-top: 1rem;" data-lang="desc_ozyakup">Şampiyonluk sezonlarının mimarlarından. Futbol zekası ve
+            asist yeteneğiyle dikkat çekti.</p>
+        </div>
+
+        <div class="card">
+          <h4 data-lang="name_burak">🏹 Burak Yılmaz - Kral</h4><img src="resimler/burak.jpg" class="oyuncu-resmi">
+          <p style="margin-top: 1rem;" data-lang="desc_burak">İkinci gelişinde attığı gollerle takımı sırtlayarak
+            kaptanlığa kadar yükseldi.</p>
+        </div>
+
+        <div class="card">
+          <h4 data-lang="name_vida">🇭🇷 Domagoj Vida - Dövüşçü</h4><img src="resimler/vida.jpg" class="oyuncu-resmi">
+          <p style="margin-top: 1rem;" data-lang="desc_vida">Savunmadaki agresifliği ve bitmek bilmeyen enerjisiyle
+            taraftarın sevgilisi oldu.</p>
+        </div>
+
+        <div class="card">
+          <h4 data-lang="name_olcay">⚡ Olcay Şahan - Çalışkanlık</h4><img src="resimler/olcay.jpg" class="oyuncu-resmi">
+          <p style="margin-top: 1rem;" data-lang="desc_olcay">Sahadaki bitmek bilmeyen koşusu ve mücadelesiyle
+            taraftarın takdirini kazandı.</p>
+        </div>
+
+        <div class="card">
+          <h4 data-lang="name_ilhan">🌟 İlhan Mansız - Artistik</h4><img src="resimler/ilhan-mansiz.jpg"
+            class="oyuncu-resmi">
+          <p style="margin-top: 1rem;" data-lang="desc_ilhan">100. yıl şampiyonluğunun en önemli mimarlarından. Estetik
+            golleriyle efsaneleşti.</p>
+        </div>
+
+        <div class="card">
+          <h4 data-lang="name_nihat">⚽ Nihat Kahveci - Türk Yıldızı</h4><img src="resimler/nihat.jpg"
+            class="oyuncu-resmi">
+          <p style="margin-top: 1rem;" data-lang="desc_nihat">Altyapıdan yetişip Avrupa'ya giden ender yeteneklerden.
+            Hızı ve tekniğiyle sevildi.</p>
+        </div>
+
+        <div class="card">
+          <h4 data-lang="name_tayfur">🛡 Tayfur Havutçu - İstikrar</h4><img src="resimler/tayfur.jpg"
+            class="oyuncu-resmi">
+          <p style="margin-top: 1rem;" data-lang="desc_tayfur">Uzun yıllar kaptanlık yaptı. Soğukkanlılığıyla modern ön
+            libero tanımı oldu.</p>
+        </div>
+
+        <div class="card">
+          <h4 data-lang="name_tosic">💪 Duško Tošić - Sırp Asker</h4><img src="resimler/tosic.jpg" class="oyuncu-resmi">
+          <p style="margin-top: 1rem;" data-lang="desc_tosic">Sertliği ve mücadeleci ruhuyla Beşiktaş savunmasına
+            istikrar getirdi.</p>
+        </div>
+
+        <div class="card">
+          <h4 data-lang="name_ernst">🇩🇪 Fabian Ernst - Alman Makinesi</h4><img src="resimler/ernst.jpg"
+            class="oyuncu-resmi">
+          <p style="margin-top: 1rem;" data-lang="desc_ernst">Orta sahanın dinamosu. Disiplini ve top kapma becerisiyle
+            takdir kazandı.</p>
+        </div>
+
+        <div class="card">
+          <h4 data-lang="name_cordoba">🧤 Oscar Córdoba - Panter</h4><img src="resimler/cordoba.jpg"
+            class="oyuncu-resmi">
+          <p style="margin-top: 1rem;" data-lang="desc_cordoba">100. yıl şampiyonluğunun kalesi. Beşiktaş tarihinin en
+            teknik kalecisidir.</p>
+        </div>
+
+        <div class="card">
+          <h4 data-lang="name_rafa">🇵🇹 Rafa Silva - Rüzgar</h4><img src="resimler/rafa-silva.jpg"
+            class="oyuncu-resmi">
+          <p style="margin-top: 1rem;" data-lang="desc_rafa">Güncel hücum gücüne katkı sağlayan yıldız. Hızı ve skor
+            katkısıyla dikkat çekti.</p>
+        </div>
+
+        <div class="card">
+          <h4 data-lang="name_marcelo">🧱 Marcelo Guedes - Duvar</h4><img src="resimler/marcelo.jpg"
+            class="oyuncu-resmi">
+          <p style="margin-top: 1rem;" data-lang="desc_marcelo">Hava toplarındaki hakimiyeti ve kritik golleriyle iki
+            şampiyonlukta pay sahibiydi.</p>
+        </div>
+
+        <div class="card">
+          <h4 data-lang="name_adriano">🇧🇷 Adriano Correia - Joker</h4><img src="resimler/adriano.jpg"
+            class="oyuncu-resmi">
+          <p style="margin-top: 1rem;" data-lang="desc_adriano">Barcelona'dan gelen yıldız. Oyun zekası ve tekniğiyle
+            unutulmazlar arasına girdi.</p>
+        </div>
+
+        <div class="card">
+          <h4 data-lang="name_rz">🛡 Ronaldo &amp; Zago - Efsane İkili</h4><img src="resimler/ronaldo-zago.jpg"
+            class="oyuncu-resmi">
+          <p style="margin-top: 1rem;" data-lang="desc_rz">100. yılın az gol yiyen, aşılmaz defans kurgusunun mimarları
+            oldular.</p>
+        </div>
+
+        <div class="card">
+          <h4 data-lang="name_sureyya">👔 Süreyya Soner - Efsane Emekçi</h4><img src="resimler/sureyya.jpg"
+            class="oyuncu-resmi">
+          <p style="margin-top: 1rem;" data-lang="desc_sureyya">40 yılı aşkın süredir Beşiktaş soyunma odasının kalbi.
+            Kulübün hafızasıdır.</p>
+        </div>
+
+        <div class="card">
+          <h4 data-lang="name_sifo">🎩 Mehmet Özdilek - Şifo</h4><img src="resimler/mehmet.jpg" class="oyuncu-resmi">
+          <p style="margin-top: 1rem;" data-lang="desc_sifo">Zarafeti ve sportmenliğiyle sembol isim. Hiç kırmızı kart
+            görmedi.</p>
+        </div>
+
+        <div class="card">
+          <h4 data-lang="name_ahmet">🔥 Ahmet Dursun - Barça Fatihi</h4><img src="resimler/ahmet.jpg"
+            class="oyuncu-resmi">
+          <p style="margin-top: 1rem;" data-lang="desc_ahmet">Barcelona'ya attığı gollerle ve şampiyonluk katkısıyla
+            hafızalara kazındı.</p>
+        </div>
+
+        <div class="card">
+          <h4 data-lang="name_ali">🦅 Ali Gültiken - MAF'ın A'sı</h4><img src="resimler/ali.jpg" class="oyuncu-resmi">
+          <p style="margin-top: 1rem;" data-lang="desc_ali">Efsane üçlünün bitirici ismi. Altın çağın başrol
+            oyuncusudur.</p>
+        </div>
+
+        <div class="card">
+          <h4 data-lang="name_josef">⚔️ Josef de Souza - Savaşçı</h4><img src="resimler/josef.jpg" class="oyuncu-resmi">
+          <p style="margin-top: 1rem;" data-lang="desc_josef">"Ben Beşiktaş'ın askeriyim" diyerek kalpleri kazandı. 2021
+            şampiyonluğunun mimarı.</p>
+        </div>
+
+        <div class="card">
+          <h4 data-lang="name_rosier">🇫🇷 Valentin Rosier - Enerji</h4><img src="resimler/rosier.jpg"
+            class="oyuncu-resmi">
+          <p style="margin-top: 1rem;" data-lang="desc_rosier">Hızı ve tutkusuyla sağ kanadı domine etti. "Beşiktaş'ın
+            Çocuğu".</p>
+        </div>
+
+        <div class="card">
+          <h4 data-lang="name_gedson">🇵🇹 Gedson Fernandes - Motor</h4><img src="resimler/gedson.jpg"
+            class="oyuncu-resmi">
+          <p style="margin-top: 1rem;" data-lang="desc_gedson">Bitmek bilmeyen enerjisi ve hızıyla modern orta sahanın
+            kilit ismi.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Kadro -->
+    <div class="page-content" id="kadro">
+      <section class="hero">
+        <div class="search-container">
+         
+        </div>
+        <h2 data-lang="squad_hero_title">⚫⚪ Beşiktaş Kadrosu 2025-2026 ⚫⚪</h2>
+        <p data-lang="squad_hero_desc">Transfermarkt verilerine göre siyah-beyazlı formayı taşıyan futbolcularımız</p>
+      </section>
+
+      <div class="alert-box">
+        <h4 data-lang="manager_title">⚠ Güncel Teknik Direktör</h4>
+        <p><strong>Sergen Yalçın</strong> (30 Ağustos 2025 - )</p>
+        <p style="margin-top: 0.5rem;" data-lang="manager_desc">Kulübümüzün efsanesi, yeni dönemde takımın başında!
+        </p>
+      </div>
+
+      <h3 class="section-title" data-lang="pos_gk_title">Kaleciler</h3>
+      <div class="player-grid">
+        <div class="player-card">
+          <div class="player-visual">
+            <img alt="Türkiye Bayrağı" class="flag-icon" decoding="async" loading="lazy"
+              src="https://flags.fmcdn.net/data/flags/mini/tr.png" />
+          </div>
+          <h4>Ersin Destanoğlu</h4>
+          <p><span data-lang="role_gk">Kaleci</span> - #30</p>
+          <span class="player-value">€1.80m</span>
+        </div>
+        <div class="player-card">
+          <div class="player-visual">
+            <img alt="Türkiye Bayrağı" class="flag-icon" decoding="async" loading="lazy"
+              src="https://flags.fmcdn.net/data/flags/mini/tr.png" />
+          </div>
+          <h4>Mert Günok</h4>
+          <p><span data-lang="role_gk">Kaleci</span> - #1</p>
+          <span class="player-value">€800k</span>
+        </div>
+        <div class="player-card">
+          <div class="player-visual">
+            <img alt="Türkiye Bayrağı" class="flag-icon" decoding="async" loading="lazy"
+              src="https://flags.fmcdn.net/data/flags/mini/tr.png" />
+          </div>
+          <h4>Emre Bilgin</h4>
+          <p><span data-lang="role_gk">Kaleci</span> - #99</p>
+          <span class="player-value">€500k</span>
+        </div>
+        <div class="player-card">
+          <div class="player-visual">
+            <img alt="Türkiye Bayrağı" class="flag-icon" decoding="async" loading="lazy"
+              src="https://flags.fmcdn.net/data/flags/mini/tr.png" />
+          </div>
+          <h4>Emir Yaşar</h4>
+          <p><span data-lang="role_gk">Kaleci</span> - #96</p>
+          <span class="player-value">€100k</span>
+        </div>
+      </div>
+
+      <h3 class="section-title mt-4" data-lang="pos_def_title">Defans</h3>
+      <div class="player-grid">
+        <div class="player-card">
+          <div class="player-visual">
+            <img alt="Portekiz Bayrağı" class="flag-icon" decoding="async" loading="lazy"
+              src="https://flags.fmcdn.net/data/flags/mini/pt.png" />
+          </div>
+          <h4>Tiago Djaló</h4>
+          <p><span data-lang="role_cb">Stoper</span> - #35</p>
+          <span class="player-value">€8.00m</span>
+        </div>
+        <div class="player-card">
+          <div class="player-visual">
+            <img alt="Almanya Bayrağı" class="flag-icon" decoding="async" loading="lazy"
+              src="https://flags.fmcdn.net/data/flags/mini/de.png" />
+          </div>
+          <h4>Felix Uduokhai</h4>
+          <p><span data-lang="role_cb">Stoper</span> - #14</p>
+          <span class="player-value">€6.00m</span>
+        </div>
+        <div class="player-card">
+          <div class="player-visual">
+            <img alt="Türkiye Bayrağı" class="flag-icon" decoding="async" loading="lazy"
+              src="https://flags.fmcdn.net/data/flags/mini/tr.png" />
+          </div>
+          <h4>Emirhan Topçu</h4>
+          <p><span data-lang="role_cb">Stoper</span> - #53</p>
+          <span class="player-value">€5.00m</span>
+        </div>
+        <div class="player-card">
+          <div class="player-visual">
+            <img alt="Brezilya Bayrağı" class="flag-icon" decoding="async" loading="lazy"
+              src="https://flags.fmcdn.net/data/flags/mini/br.png" />
+          </div>
+          <h4>Gabriel Paulista</h4>
+          <p><span data-lang="role_cb">Stoper</span> - #3</p>
+          <span class="player-value">€900k</span>
+        </div>
+        <div class="player-card">
+          <div class="player-visual">
+            <img alt="Çekya Bayrağı" class="flag-icon" decoding="async" loading="lazy"
+              src="https://flags.fmcdn.net/data/flags/mini/cz.png" />
+          </div>
+          <h4>David Jurásek</h4>
+          <p><span data-lang="role_lb">Sol Bek</span> - #39</p>
+          <span class="player-value">€5.00m</span>
+        </div>
+        <div class="player-card">
+          <div class="player-visual">
+            <img alt="Türkiye Bayrağı" class="flag-icon" decoding="async" loading="lazy"
+              src="https://flags.fmcdn.net/data/flags/mini/tr.png" />
+          </div>
+          <h4>Rıdvan Yılmaz</h4>
+          <p><span data-lang="role_lb">Sol Bek</span> - #33</p>
+          <span class="player-value">€3.50m</span>
+        </div>
+        <div class="player-card">
+          <div class="player-visual">
+            <img alt="Türkiye Bayrağı" class="flag-icon" decoding="async" loading="lazy"
+              src="https://flags.fmcdn.net/data/flags/mini/tr.png" />
+          </div>
+          <h4>Taylan Bulut</h4>
+          <p><span data-lang="role_rb">Sağ Bek</span> - #22</p>
+          <span class="player-value">€6.00m</span>
+        </div>
+        <div class="player-card">
+          <div class="player-visual">
+            <img alt="Türkiye Bayrağı" class="flag-icon" decoding="async" loading="lazy"
+              src="https://flags.fmcdn.net/data/flags/mini/tr.png" />
+          </div>
+          <h4>Gökhan Sazdağı</h4>
+          <p><span data-lang="role_rb">Sağ Bek</span> - #25</p>
+          <span class="player-value">€1.50m</span>
+        </div>
+        <div class="player-card">
+          <div class="player-visual">
+            <img alt="Norveç Bayrağı" class="flag-icon" decoding="async" loading="lazy"
+              src="https://flags.fmcdn.net/data/flags/mini/no.png" />
+          </div>
+          <h4>Jonas Svensson</h4>
+          <p><span data-lang="role_rb">Sağ Bek</span> - #2</p>
+          <span class="player-value">€1.00m</span>
+        </div>
+      </div>
+
+      <h3 class="section-title mt-4" data-lang="pos_mid_title">Orta Saha</h3>
+      <div class="player-grid">
+        <div class="player-card">
+          <div class="player-visual">
+            <img alt="Türkiye Bayrağı" class="flag-icon" decoding="async" loading="lazy"
+              src="https://flags.fmcdn.net/data/flags/mini/tr.png" />
+          </div>
+          <h4>Orkun Kökçü</h4>
+          <p><span data-lang="role_cm">Merkez Orta Saha</span> - #10</p>
+          <span class="player-value">€28.00m</span>
+        </div>
+        <div class="player-card">
+          <div class="player-visual">
+            <img alt="Nijerya Bayrağı" class="flag-icon" decoding="async" loading="lazy"
+              src="https://flags.fmcdn.net/data/flags/mini/ng.png" />
+          </div>
+          <h4>Wilfred Ndidi</h4>
+          <p><span data-lang="role_dm">Ön Libero</span> - #4</p>
+          <span class="player-value">€12.00m</span>
+        </div>
+        <div class="player-card">
+          <div class="player-visual">
+            <img alt="Türkiye Bayrağı" class="flag-icon" decoding="async" loading="lazy"
+              src="https://flags.fmcdn.net/data/flags/mini/tr.png" />
+          </div>
+          <h4>Demir Ege Tıknaz</h4>
+          <p><span data-lang="role_dm">Ön Libero</span> - #5</p>
+          <span class="player-value">€6.00m</span>
+        </div>
+        <div class="player-card">
+          <div class="player-visual">
+            <img alt="Türkiye Bayrağı" class="flag-icon" decoding="async" loading="lazy"
+              src="https://flags.fmcdn.net/data/flags/mini/tr.png" />
+          </div>
+          <h4>Kartal Yılmaz</h4>
+          <p><span data-lang="role_dm">Ön Libero</span> - #17</p>
+          <span class="player-value">€2.80m</span>
+        </div>
+        <div class="player-card">
+          <div class="player-visual">
+            <img alt="Türkiye Bayrağı" class="flag-icon" decoding="async" loading="lazy"
+              src="https://flags.fmcdn.net/data/flags/mini/tr.png" />
+          </div>
+          <h4>Salih Uçan</h4>
+          <p><span data-lang="role_cm">Merkez Orta Saha</span> - #8</p>
+          <span class="player-value">€1.50m</span>
+        </div>
+        <div class="player-card">
+          <div class="player-visual">
+            <img alt="Türkiye Bayrağı" class="flag-icon" decoding="async" loading="lazy"
+              src="https://flags.fmcdn.net/data/flags/mini/tr.png" />
+          </div>
+          <h4>Necip Uysal</h4>
+          <p><span data-lang="role_dm">Ön Libero</span> - #20</p>
+          <span class="player-value">€300k</span>
+        </div>
+      </div>
+
+      <h3 class="section-title mt-4" data-lang="pos_att_title">Hücum</h3>
+      <div class="player-grid">
+        <div class="player-card">
+          <div class="player-visual">
+            <img alt="İngiltere Bayrağı" class="flag-icon" decoding="async" loading="lazy"
+              src="https://flags.fmcdn.net/data/flags/mini/gb-eng.png" />
+          </div>
+          <h4>Tammy Abraham</h4>
+          <p><span data-lang="role_cf">Santrafor</span> - #9</p>
+          <span class="player-value">€15.00m</span>
+        </div>
+        <div class="player-card">
+          <div class="player-visual">
+            <img alt="Mali Bayrağı" class="flag-icon" decoding="async" loading="lazy"
+              src="https://flags.fmcdn.net/data/flags/mini/ml.png" />
+          </div>
+          <h4>El Bilal Touré</h4>
+          <p><span data-lang="role_cf">Santrafor</span> - #19</p>
+          <span class="player-value">€15.00m</span>
+        </div>
+        <div class="player-card">
+          <div class="player-visual">
+            <img alt="Portekiz Bayrağı" class="flag-icon" decoding="async" loading="lazy"
+              src="https://flags.fmcdn.net/data/flags/mini/pt.png" />
+          </div>
+          <h4>Jota Silva</h4>
+          <p><span data-lang="role_rw">Sağ Kanat</span> - #26</p>
+          <span class="player-value">€15.00m</span>
+        </div>
+        <div class="player-card">
+          <div class="player-visual">
+            <img alt="Çekya Bayrağı" class="flag-icon" decoding="async" loading="lazy"
+              src="https://flags.fmcdn.net/data/flags/mini/cz.png" />
+          </div>
+          <h4>Vaclav Cerny</h4>
+          <p><span data-lang="role_rw">Sağ Kanat</span> - #18</p>
+          <span class="player-value">€8.00m</span>
+        </div>
+        <div class="player-card">
+          <div class="player-visual">
+            <img alt="Türkiye Bayrağı" class="flag-icon" decoding="async" loading="lazy"
+              src="https://flags.fmcdn.net/data/flags/mini/tr.png" />
+          </div>
+          <h4>Cengiz Ünder</h4>
+          <p><span data-lang="role_rw">Sağ Kanat</span> - #11</p>
+          <span class="player-value">€7.00m</span>
+        </div>
+        <div class="player-card">
+          <div class="player-visual">
+            <img alt="Portekiz Bayrağı" class="flag-icon" decoding="async" loading="lazy"
+              src="https://flags.fmcdn.net/data/flags/mini/pt.png" />
+          </div>
+          <h4>Rafa Silva</h4>
+          <p><span data-lang="role_am">Forvet Arkası</span> - #27</p>
+          <span class="player-value">€7.00m</span>
+        </div>
+        <div class="player-card">
+          <div class="player-visual">
+            <img alt="Kosova Bayrağı" class="flag-icon" decoding="async" loading="lazy"
+              src="https://flags.fmcdn.net/data/flags/mini/xk.png" />
+          </div>
+          <h4>Milot Rashica</h4>
+          <p><span data-lang="role_rw">Sağ Kanat</span> - #7</p>
+          <span class="player-value">€5.00m</span>
+        </div>
+        <div class="player-card">
+          <div class="player-visual">
+            <img alt="Türkiye Bayrağı" class="flag-icon" decoding="async" loading="lazy"
+              src="https://flags.fmcdn.net/data/flags/mini/tr.png" />
+          </div>
+          <h4>Mustafa Hekimoğlu</h4>
+          <p><span data-lang="role_cf">Santrafor</span> - #91</p>
+          <span class="player-value">€5.00m</span>
+        </div>
+        <div class="player-card">
+          <div class="player-visual">
+            <img alt="Türkiye Bayrağı" class="flag-icon" decoding="async" loading="lazy"
+              src="https://flags.fmcdn.net/data/flags/mini/tr.png" />
+          </div>
+          <h4>Devrim Şahin</h4>
+          <p><span data-lang="role_lw">Sol Kanat</span> - #52</p>
+          <span class="player-value">€100k</span>
+        </div>
+      </div>
+
+      <div class="player-info-popup hidden" id="playerInfoPopup"></div>
+
+      <div class="card mt-4">
+        <h3 data-lang="stats_title">📊 Kadro İstatistikleri (Transfermarkt 25/26 Verileri)</h3>
+        <div
+          style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 1.5rem;">
+          <div style="text-align: center; padding: 1rem; background: rgba(255,255,255,0.05); border-radius: 12px;">
+            <div style="font-size: 2rem; font-weight: bold; color: #fff;">28</div>
+            <div style="color: #b0b0b0; margin-top: 0.5rem;" data-lang="stat_total_players">Toplam Oyuncu</div>
+          </div>
+          <div style="text-align: center; padding: 1rem; background: rgba(255,255,255,0.05); border-radius: 12px;">
+            <div style="font-size: 2rem; font-weight: bold; color: #fff;">26.8</div>
+            <div style="color: #b0b0b0; margin-top: 0.5rem;" data-lang="stat_avg_age">Ortalama Yaş</div>
+          </div>
+          <div style="text-align: center; padding: 1rem; background: rgba(255,255,255,0.05); border-radius: 12px;">
+            <div style="font-size: 2rem; font-weight: bold; color: #fff;">€167.80m</div>
+            <div style="color: #b0b0b0; margin-top: 0.5rem;" data-lang="stat_total_value">Toplam Piyasa Değeri</div>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="section-title mt-4" data-lang="squad_detail_title">🦅 2025-2026 Sezonu Güncel Kadro Detaylı</h3>
+      <p class="mb-4" data-lang="squad_detail_desc">Yeni transferler, tecrübeli isimler ve altyapıdan gelen genç
+        yetenekler.</p>
+
+      <div class="info-grid">
+        <div class="info-card" style="animation-delay: 0.2s;">
+          <h4>💕 Rafa Silva 💕</h4>
+          <img alt="Rafa Silva" class="oyuncu-resmi" decoding="async" loading="lazy" src="resimler/rafa-silva.jpg" />
+          <p><strong data-lang="label_pos">Pozisyon:</strong> <span data-lang="role_am">Forvet Arkası</span> / <span
+              data-lang="role_winger">Kanat</span></p>
+          <p style="margin-top: 0.5rem;" data-lang="desc_player_rafa">Hücumun beyni. Yüksek tekniği ve gol/asist
+            katkısıyla takımın en büyük yıldızı.</p>
+        </div>
+        <div class="info-card" style="animation-delay: 0.5s;">
+          <h4>🦅 Semih Kılıçsoy 🦅</h4>
+          <img alt="Semih Kılıçsoy" class="oyuncu-resmi" decoding="async" loading="lazy"
+            src="resimler/semih-kilicsoy.jpg" />
+          <p><strong data-lang="label_pos">Pozisyon:</strong> <span data-lang="role_cf">Santrafor</span></p>
+          <p style="margin-top: 0.5rem;" data-lang="desc_player_semih">Altyapıdan çıkan golcü. Çevikliği ve
+            soğukkanlılığıyla taraftarın sevgilisi.</p>
+        </div>
+        <div class="info-card" style="animation-delay: 0.6s;">
+          <h4>⚡ Cengiz Ünder ⚡</h4>
+          <img alt="Cengiz Ünder" class="oyuncu-resmi" decoding="async" loading="lazy"
+            src="resimler/cengiz-under.jpg" />
+          <p><strong data-lang="label_pos">Pozisyon:</strong> <span data-lang="role_rw">Sağ Kanat</span></p>
+          <p style="margin-top: 0.5rem;" data-lang="desc_player_cengiz">Hızı ve güçlü sol ayağıyla hücuma çeşitlilik
+            katan Milli Takım oyuncusu.</p>
+        </div>
+        <div class="info-card" style="animation-delay: 0.7s;">
+          <h4>🇨🇿 Vaclav Cerny 🇨🇿</h4>
+          <img alt="Vaclav Cerny" class="oyuncu-resmi" decoding="async" loading="lazy"
+            src="resimler/vaclav-cerny.jpg" />
+          <p><strong data-lang="label_pos">Pozisyon:</strong> <span data-lang="role_rw">Sağ Kanat</span></p>
+          <p style="margin-top: 0.5rem;" data-lang="desc_player_cerny">Çek kanat oyuncusu. Teknik ve etkili
+            driplingleriyle bilinen süratli isim.</p>
+        </div>
+        <div class="info-card" style="animation-delay: 0.8s;">
+          <h4>🇵🇹 Jota Silva 🇵🇹</h4>
+          <img alt="Jota Silva" class="oyuncu-resmi" decoding="async" loading="lazy" src="resimler/jota-silva.jpg" />
+          <p><strong data-lang="label_pos">Pozisyon:</strong> <span data-lang="role_rw">Sağ Kanat</span></p>
+          <p style="margin-top: 0.5rem;" data-lang="desc_player_jota">Portekiz'den gelen dinamik kanat oyuncusu.
+            Enerjisi ve hücumdaki verimliliğiyle dikkat çekiyor.</p>
+        </div>
+        <div class="info-card" style="animation-delay: 0.81s;">
+          <h4>🇽🇰 Milot Rashica 🇽🇰</h4>
+          <img alt="Milot Rashica" class="oyuncu-resmi" decoding="async" loading="lazy" src="resimler/rashica.jpg" />
+          <p><strong data-lang="label_pos">Pozisyon:</strong> <span data-lang="role_rw">Sağ Kanat</span></p>
+          <p style="margin-top: 0.5rem;" data-lang="desc_player_rashica">Tecrübeli kanat oyuncusu. Hem hız hem de
+            bitiricilik yeteneğiyle öne çıkıyor.</p>
+        </div>
+        <div class="info-card" style="animation-delay: 0.82s;">
+          <h4>🆕 Devrim Şahin 🆕</h4>
+          <img alt="Devrim Şahin" class="oyuncu-resmi" decoding="async" loading="lazy" src="resimler/devrim.jpg" />
+          <p><strong data-lang="label_pos">Pozisyon:</strong> <span data-lang="role_lw">Sol Kanat</span></p>
+          <p style="margin-top: 0.5rem;" data-lang="desc_player_devrim">Altyapıdan yükselen genç, sol kanat
+            potansiyeli.
+          </p>
+        </div>
+        <div class="info-card" style="animation-delay: 0.4s;">
+          <h4>🦾 Tammy Abraham 🦾</h4>
+          <img alt="Tammy Abraham" class="oyuncu-resmi" decoding="async" loading="lazy"
+            src="resimler/tammy-abraham.jpg" />
+          <p><strong data-lang="label_pos">Pozisyon:</strong> <span data-lang="role_cf">Santrafor</span></p>
+          <p style="margin-top: 0.5rem;" data-lang="desc_player_tammy">Ceza sahası içindeki güçlü varlığı ve
+            bitiricilik
+            yeteneğiyle hücumun ana hedefi.</p>
+        </div>
+        <div class="info-card" style="animation-delay: 0.9s;">
+          <h4>🎯 El Bilal Touré 🎯</h4>
+          <img alt="El Bilal Touré" class="oyuncu-resmi" decoding="async" loading="lazy"
+            src="resimler/el-bilal-toure.jpg" />
+          <p><strong data-lang="label_pos">Pozisyon:</strong> <span data-lang="role_cf">Santrafor</span></p>
+          <p style="margin-top: 0.5rem;" data-lang="desc_player_toure">Genç ve potansiyelli forvet. Hızı ve
+            enerjisiyle
+            hücum hattının rotasyon gücü.</p>
+        </div>
+        <div class="info-card" style="animation-delay: 1.0s;">
+          <h4>🆕 Mustafa Hekimoğlu 🆕</h4>
+          <img alt="Mustafa Hekimoğlu" class="oyuncu-resmi" decoding="async" loading="lazy"
+            src="resimler/mustafa-hekimoglu.jpg" />
+          <p><strong data-lang="label_pos">Pozisyon:</strong> <span data-lang="role_cf">Santrafor</span></p>
+          <p style="margin-top: 0.5rem;" data-lang="desc_player_mustafa">Altyapıdan yükselen genç golcü. Gelecek vaat
+            eden yeteneklerden biri.</p>
+        </div>
+        <div class="info-card" style="animation-delay: 0.3s;">
+          <h4>🖤🤍 Orkun Kökçü 🖤🤍</h4>
+          <img alt="Orkun Kökçü" class="oyuncu-resmi" decoding="async" loading="lazy" src="resimler/orkun-kokcu.jpg" />
+          <p><strong data-lang="label_pos">Pozisyon:</strong> <span data-lang="role_cm">Merkez Orta Saha</span></p>
+          <p style="margin-top: 0.5rem;" data-lang="desc_player_orkun">Oyun kurucu, lider ve takımın beyni. Uzaktan
+            şutları ve pas yeteneğiyle öne çıkıyor.</p>
+        </div>
+        <div class="info-card" style="animation-delay: 0.31s;">
+          <h4>🇹🇷 Salih Uçan 🇹🇷</h4>
+          <img alt="Salih Uçan" class="oyuncu-resmi" decoding="async" loading="lazy" src="resimler/salih.jpg" />
+          <p><strong data-lang="label_pos">Pozisyon:</strong> <span data-lang="role_cm">Merkez Orta Saha</span></p>
+          <p style="margin-top: 0.5rem;" data-lang="desc_player_salih">Tecrübeli yerli orta saha. Pas kalitesi ve
+            tecrübesiyle katkı sağlıyor.</p>
+        </div>
+        <div class="info-card" style="animation-delay: 1.1s;">
+          <h4>🧱 Wilfred Ndidi 🧱</h4>
+          <img alt="Wilfred Ndidi" class="oyuncu-resmi" decoding="async" loading="lazy"
+            src="resimler/wilfred-ndidi.jpg" />
+          <p><strong data-lang="label_pos">Pozisyon:</strong> <span data-lang="role_dm">Ön Libero</span></p>
+          <p style="margin-top: 0.5rem;" data-lang="desc_player_ndidi">Orta sahanın savunma kalkanı. Güçlü fizik ve
+            top
+            kapma yeteneğiyle biliniyor.</p>
+        </div>
+        <div class="info-card" style="animation-delay: 1.2s;">
+          <h4>🇹🇷 Kartal Yılmaz 🇹🇷</h4>
+          <img alt="Kartal Kayra Yılmaz" class="oyuncu-resmi" decoding="async" loading="lazy"
+            src="resimler/kartal-yilmaz.jpg" />
+          <p><strong data-lang="label_pos">Pozisyon:</strong> <span data-lang="role_dm">Ön Libero</span></p>
+          <p style="margin-top: 0.5rem;" data-lang="desc_player_kartal">Altyapıdan gelen enerjik ve mücadeleci orta
+            saha
+            oyuncusu. Geleceğin kilit ismi.</p>
+        </div>
+        <div class="info-card" style="animation-delay: 1.3s;">
+          <h4>🇹🇷 Demir Tıknaz 🇹🇷</h4>
+          <img alt="Demir Ege Tıknaz" class="oyuncu-resmi" decoding="async" loading="lazy"
+            src="resimler/demir-tiknaz.jpg" />
+          <p><strong data-lang="label_pos">Pozisyon:</strong> <span data-lang="role_dm">Ön Libero</span></p>
+          <p style="margin-top: 0.5rem;" data-lang="desc_player_demir">Oyun görüşü ve pas yeteneği yüksek genç ön
+            libero. Altyapının parlayan yıldızlarından.</p>
+        </div>
+        <div class="info-card" style="animation-delay: 1.4s;">
+          <h4>🇹🇷 Necip Uysal 🇹🇷</h4>
+          <img alt="Necip Uysal" class="oyuncu-resmi" decoding="async" loading="lazy" src="resimler/necip.jpg" />
+          <p><strong data-lang="label_pos">Pozisyon:</strong> <span data-lang="role_dm">Ön Libero</span> / Defans</p>
+          <p style="margin-top: 0.5rem;" data-lang="desc_player_necip_squad">Kulübe sadakatiyle bilinen kaptan.
+            Takımın
+            her pozisyonda güvenilir jokeri.</p>
+        </div>
+        <div class="info-card" style="animation-delay: 1.5s;">
+          <h4>🇧🇷 Gabriel Paulista 🇧🇷</h4>
+          <img alt="Gabriel Paulista" class="oyuncu-resmi" decoding="async" loading="lazy"
+            src="resimler/paulista.jpg" />
+          <p><strong data-lang="label_pos">Pozisyon:</strong> <span data-lang="role_cb">Stoper</span></p>
+          <p style="margin-top: 0.5rem;" data-lang="desc_player_paulista">Deneyimli Brezilyalı stoper. Savunmaya
+            liderlik ve sertlik getiriyor.</p>
+        </div>
+        <div class="info-card" style="animation-delay: 1.6s;">
+          <h4>🇵🇹 Tiago Djaló 🇵🇹</h4>
+          <img alt="Tiago Djaló" class="oyuncu-resmi" decoding="async" loading="lazy" src="resimler/tiago-djalo.jpg" />
+          <p><strong data-lang="label_pos">Pozisyon:</strong> <span data-lang="role_cb">Stoper</span></p>
+          <p style="margin-top: 0.5rem;" data-lang="desc_player_djalo">Genç ve atletik Portekizli stoper. Geleceğin
+            savunma yıldızlarından biri.</p>
+        </div>
+        <div class="info-card" style="animation-delay: 1.8s;">
+          <h4>🇹🇷 Emirhan Topçu 🇹🇷</h4>
+          <img alt="Emirhan Topçu" class="oyuncu-resmi" decoding="async" loading="lazy"
+            src="resimler/emirhan-topcu.jpg" />
+          <p><strong data-lang="label_pos">Pozisyon:</strong> <span data-lang="role_cb">Stoper</span></p>
+          <p style="margin-top: 0.5rem;" data-lang="desc_player_emirhan">Genç ve başarılı yerli stoper. Rize'den
+            transfer edilen önemli bir potansiyel.</p>
+        </div>
+        <div class="info-card" style="animation-delay: 1.81s;">
+          <h4>🇩🇪 Felix Uduokhai 🇩🇪</h4>
+          <img alt="Felix Uduokhai" class="oyuncu-resmi" decoding="async" loading="lazy" src="resimler/felix.jpg" />
+          <p><strong data-lang="label_pos">Pozisyon:</strong> <span data-lang="role_cb">Stoper</span></p>
+          <p style="margin-top: 0.5rem;" data-lang="desc_player_felix">Alman asıllı stoper. Hava toplarında etkili ve
+            sağlam duruşuyla dikkat çekiyor.</p>
+        </div>
+        <div class="info-card" style="animation-delay: 1.7s;">
+          <h4>🇹🇷 Rıdvan Yılmaz 🇹🇷</h4>
+          <img alt="Rıdvan Yılmaz" class="oyuncu-resmi" decoding="async" loading="lazy"
+            src="resimler/ridvan-yilmaz.jpg" />
+          <p><strong data-lang="label_pos">Pozisyon:</strong> <span data-lang="role_lb">Sol Bek</span></p>
+          <p style="margin-top: 0.5rem;" data-lang="desc_player_ridvan">Altyapıdan yetişen yetenekli sol bek. Hızı ve
+            hücum katkısıyla biliniyor.</p>
+        </div>
+        <div class="info-card" style="animation-delay: 1.71s;">
+          <h4>🇨🇿 David Jurásek 🇨🇿</h4>
+          <img alt="David Jurásek" class="oyuncu-resmi" decoding="async" loading="lazy" src="resimler/jurasek.jpg" />
+          <p><strong data-lang="label_pos">Pozisyon:</strong> <span data-lang="role_lb">Sol Bek</span></p>
+          <p style="margin-top: 0.5rem;" data-lang="desc_player_jurasek">Çek sol bek. Hızı ve kanattaki
+            bindirmeleriyle
+            hücuma destek veriyor.</p>
+        </div>
+        <div class="info-card" style="animation-delay: 1.72s;">
+          <h4>🇹🇷 Taylan Bulut 🇹🇷</h4>
+          <img alt="Taylan Bulut" class="oyuncu-resmi" decoding="async" loading="lazy" src="resimler/taylan.jpg" />
+          <p><strong data-lang="label_pos">Pozisyon:</strong> <span data-lang="role_rb">Sağ Bek</span></p>
+          <p style="margin-top: 0.5rem;" data-lang="desc_player_taylan">Altyapıdan gelen genç ve potansiyelli sağ bek.
+          </p>
+        </div>
+        <div class="info-card" style="animation-delay: 1.73s;">
+          <h4>🇹🇷 Gökhan Sazdağı 🇹🇷</h4>
+          <img alt="Gökhan Sazdağı" class="oyuncu-resmi" decoding="async" loading="lazy" src="resimler/gokhan.jpg" />
+          <p><strong data-lang="label_pos">Pozisyon:</strong> <span data-lang="role_rb">Sağ Bek</span></p>
+          <p style="margin-top: 0.5rem;" data-lang="desc_player_gokhan">Tecrübeli ve mücadeleci sağ bek/kanat
+            oyuncusu.
+          </p>
+        </div>
+        <div class="info-card" style="animation-delay: 1.74s;">
+          <h4>🇳🇴 Jonas Svensson 🇳🇴</h4>
+          <img alt="Jonas Svensson" class="oyuncu-resmi" decoding="async" loading="lazy" src="resimler/svensson.jpg" />
+          <p><strong data-lang="label_pos">Pozisyon:</strong> <span data-lang="role_rb">Sağ Bek</span></p>
+          <p style="margin-top: 0.5rem;" data-lang="desc_player_svensson">İstikrarlı Norveçli bek. Defansif yönü
+            güçlü.
+          </p>
+        </div>
+        <div class="info-card" style="animation-delay: 1.9s;">
+          <h4>🧤 Mert Günok 🧤</h4>
+          <img alt="Mert Günok" class="oyuncu-resmi" decoding="async" loading="lazy" src="resimler/mert-gunok.jpg" />
+          <p><strong data-lang="label_pos">Pozisyon:</strong> <span data-lang="role_gk">Kaleci</span></p>
+          <p style="margin-top: 0.5rem;" data-lang="desc_player_mert">Tecrübeli ve milli kaleci. Kalesinde güven veren
+            duruşuyla takımın 1 numarası.</p>
+        </div>
+        <div class="info-card" style="animation-delay: 2.0s;">
+          <h4>🧤 Ersin Destanoğlu 🧤</h4>
+          <img alt="Ersin Destanoğlu" class="oyuncu-resmi" decoding="async" loading="lazy"
+            src="resimler/ersin-destanoglu.jpg" />
+          <p><strong data-lang="label_pos">Pozisyon:</strong> <span data-lang="role_gk">Kaleci</span></p>
+          <p style="margin-top: 0.5rem;" data-lang="desc_player_ersin">Beşiktaş altyapısının önemli yeteneği. Gelecek
+            için büyük umut vadediyor.</p>
+        </div>
+        <div class="info-card" style="animation-delay: 2.01s;">
+          <h4>🧤 Emre Bilgin 🧤</h4>
+          <img alt="Emre Bilgin" class="oyuncu-resmi" decoding="async" loading="lazy" src="resimler/emre.jpg" />
+          <p><strong data-lang="label_pos">Pozisyon:</strong> <span data-lang="role_gk">Kaleci</span></p>
+          <p style="margin-top: 0.5rem;" data-lang="desc_player_emre">Genç ve potansiyelli bir diğer altyapı kalecisi.
+          </p>
+        </div>
+        <div class="info-card" style="animation-delay: 2.02s;">
+          <h4>🧤 Emir Yaşar 🧤</h4>
+          <img alt="Emir Yaşar" class="oyuncu-resmi" decoding="async" loading="lazy" src="resimler/emir.jpg" />
+          <p><strong data-lang="label_pos">Pozisyon:</strong> <span data-lang="role_gk">Kaleci</span></p>
+          <p style="margin-top: 0.5rem;" data-lang="desc_player_emir">Altyapıdan A takıma yükselen en genç
+            kalecilerden.
+          </p>
+        </div>
+      </div>
+
+
+      <section class="card">
+        <h3 id="tenYearTitle" data-lang="history_title">📅 Son 10 Yıl Kadroları (2015/16–2024/25)</h3>
+        <p id="tenYearDesc" data-lang="history_desc">Sezon seçerek Beşiktaş’ın son 10 yıldaki kadrolarını
+          inceleyebilirsin.</p>
+        <div class="ten-year-controls">
+          <label for="seasonSelect" id="tenYearSeasonLabel" data-lang="label_select_season">Sezon seç</label>
+          <select id="seasonSelect"></select>
+        </div>
+        <div class="table-container">
+          <table class="ten-year-table">
+            <thead>
+              <tr>
+                <th id="tenYearThName" data-lang="th_player">Oyuncu</th>
+                <th id="tenYearThPos" data-lang="th_pos">Pozisyon</th>
+                <th id="tenYearThApps" data-lang="th_apps">Maç</th>
+                <th id="tenYearThGoals" data-lang="th_goals">Gol</th>
+                <th id="tenYearThAssists" data-lang="th_assists">Asist</th>
+              </tr>
+            </thead>
+            <tbody id="tenYearTableBody"></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+
+
+
+    <!-- ================= TARİH ================= -->
+    <div class="page-content" id="tarih">
+      <section class="hero">
+        <div class="hero-slider">
+          <div class="hero-slide active">
+            <h2 data-lang="hist_hero_title1">📜 Beşiktaş Tarihi - 1903'ten Günümüze 📜</h2>
+            <p data-lang="hist_hero_desc1">Türkiye'nin en köklü kulüplerinden biri olan Beşiktaş Jimnastik Kulübü'nün
+              şanlı tarih yolculuğu</p>
+          </div>
+          <div class="hero-slide">
+            <h2 data-lang="hist_hero_title2">⚫⚪ Siyah-Beyaz Efsane ⚫⚪</h2>
+            <p data-lang="hist_hero_desc2">3 kıtada oynayan ilk Türk takımı ve Avrupa'da kupası olan ilk Türk kulübü
+            </p>
+          </div>
+          <div class="hero-slide">
+            <h2 data-lang="hist_hero_title3">🏆 16 Süper Lig, 11 Türkiye Kupası 🏆</h2>
+            <p data-lang="hist_hero_desc3">Başarılarla dolu 120 yıllık görkemli tarih</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- TARİHİ ÖZET İSTATİSTİKLER -->
+      <div class="stats-banner">
+        <div class="stat-box" data-count="1903">
+          <div class="stat-value">0</div>
+          <div class="stat-label" data-lang="stat_founding_year">Kuruluş Yılı</div>
+        </div>
+        <div class="stat-box" data-count="121">
+          <div class="stat-value">0</div>
+          <div class="stat-label" data-lang="stat_history_years">Yıllık Tarih</div>
+        </div>
+        <div class="stat-box" data-count="16">
+          <div class="stat-value">0</div>
+          <div class="stat-label" data-lang="stat_league_titles">Süper Lig Şampiyonluğu</div>
+        </div>
+        <div class="stat-box" data-count="11">
+          <div class="stat-value">0</div>
+          <div class="stat-label" data-lang="stat_cup_titles">Türkiye Kupası</div>
+        </div>
+        <div class="stat-box" data-count="9">
+          <div class="stat-value">0</div>
+          <div class="stat-label" data-lang="stat_super_cups">Süper Kupa</div>
+        </div>
+        <div class="stat-box" data-count="3">
+          <div class="stat-value">0</div>
+          <div class="stat-label" data-lang="stat_3_continents">Kıtada Oynayan İlk Türk Takımı</div>
+        </div>
+      </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+      <!-- TARİH ZAMAN ÇİZELGESİ -->
+      <h3 class="section-title" data-lang="timeline_title">⏳ Tarih Zaman Çizelgesi</h3>
+      <div class="timeline timeline-v2">
+
+        <div class="timeline-row">
+          <div class="timeline-photo">
+            <img class="timeline-photo-img" src="resimler/1903.jpg" alt="1903">
+            <div class="timeline-photo-cap" data-lang="tl_1903_cap">1903 • 🌟 Kulübün Kuruluşu</div>
+          </div>
+          <div class="timeline-line"><span class="timeline-dot" aria-hidden="true"></span></div>
+          <div class="timeline-card">
+            <div class="timeline-year">1903</div>
+            <h4 data-lang="tl_1903_title">🌟 Kulübün Kuruluşu</h4>
+            <p data-lang="tl_1903_desc">Osmanlı İmparatorluğu döneminde, İstanbul Beşiktaş'ta gençlerin oluşturduğu
+              Bereket Jimnastik Kulübü olarak kuruldu. İlk başkan Mehmet Şamil Bey oldu.</p>
+            <div class="timeline-tags">
+              <span class="tag" data-lang="tag_foundation">Kuruluş</span>
+              <span class="tag" data-lang="tag_samil">Mehmet Şamil Bey</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-row">
+          <div class="timeline-photo">
+            <img class="timeline-photo-img" src="resimler/1911.jpg" alt="1911">
+            <div class="timeline-photo-cap" data-lang="tl_1911_cap">1911 • 🏷 İsim Değişikliği</div>
+          </div>
+          <div class="timeline-line"><span class="timeline-dot" aria-hidden="true"></span></div>
+          <div class="timeline-card">
+            <div class="timeline-year">1911</div>
+            <h4 data-lang="tl_1911_title">🏷 İsim Değişikliği</h4>
+            <p data-lang="tl_1911_desc">Kulüp adını "Beşiktaş Jimnastik Kulübü" olarak değiştirdi. Siyah-beyaz
+              renkleri
+              resmen benimsendi.</p>
+            <div class="timeline-tags">
+              <span class="tag" data-lang="tag_name_change">İsim Değişikliği</span>
+              <span class="tag" data-lang="tag_bw">Siyah-Beyaz</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-row">
+          <div class="timeline-photo">
+            <img class="timeline-photo-img" src="resimler/1920.jpg" alt="1920">
+            <div class="timeline-photo-cap" data-lang="tl_1920_cap">1920 • ⚽ Futbol Branşının Açılması</div>
+          </div>
+          <div class="timeline-line"><span class="timeline-dot" aria-hidden="true"></span></div>
+          <div class="timeline-card">
+            <div class="timeline-year">1920</div>
+            <h4 data-lang="tl_1920_title">⚽ Futbol Branşının Açılması</h4>
+            <p data-lang="tl_1920_desc">Kulüp bünyesinde futbol branşı açıldı ve ilk futbol takımı kuruldu. Beşiktaş,
+              İstanbul Ligi'ne katıldı.</p>
+            <div class="timeline-tags">
+              <span class="tag" data-lang="tag_football">Futbol</span>
+              <span class="tag" data-lang="tag_ist_league">İstanbul Ligi</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-row">
+          <div class="timeline-photo">
+            <img class="timeline-photo-img" src="resimler/1924.jpg" alt="1924">
+            <div class="timeline-photo-cap" data-lang="tl_1924_cap">1924 • 🏆 İlk Büyük Başarı</div>
+          </div>
+          <div class="timeline-line"><span class="timeline-dot" aria-hidden="true"></span></div>
+          <div class="timeline-card">
+            <div class="timeline-year">1924</div>
+            <h4 data-lang="tl_1924_title">🏆 İlk Büyük Başarı</h4>
+            <p data-lang="tl_1924_desc">Beşiktaş, İstanbul Futbol Ligi'ni şampiyon olarak tamamladı. Bu, kulübün
+              futbol
+              tarihindeki ilk büyük başarısıydı.</p>
+            <div class="timeline-tags">
+              <span class="tag" data-lang="tag_ist_champ">İstanbul Şampiyonu</span>
+              <span class="tag" data-lang="tag_first_cups">İlk Kupalar</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-row">
+          <div class="timeline-photo">
+            <img class="timeline-photo-img" src="resimler/1933.jpg" alt="1933">
+            <div class="timeline-photo-cap" data-lang="tl_1933_cap">1933 • 🏛 Basketbol Branşının Kuruluşu</div>
+          </div>
+          <div class="timeline-line"><span class="timeline-dot" aria-hidden="true"></span></div>
+          <div class="timeline-card">
+            <div class="timeline-year">1933</div>
+            <h4 data-lang="tl_1933_title">🏛 Basketbol Branşının Kuruluşu</h4>
+            <p data-lang="tl_1933_desc">Basketbol branşı kuruldu ve Türkiye'nin ilk basketbol takımlarından biri
+              oluşturuldu. Günümüzde hala aktif olarak faaliyet göstermektedir.</p>
+            <div class="timeline-tags">
+              <span class="tag" data-lang="tag_basketball">Basketbol</span>
+              <span class="tag" data-lang="tag_new_branch">Yeni Branş</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-row">
+          <div class="timeline-photo">
+            <img class="timeline-photo-img" src="resimler/1957.jpg" alt="1957">
+            <div class="timeline-photo-cap" data-lang="tl_1957_cap">1957 • 🥇 Türkiye Ligi Şampiyonluğu</div>
+          </div>
+          <div class="timeline-line"><span class="timeline-dot" aria-hidden="true"></span></div>
+          <div class="timeline-card">
+            <div class="timeline-year">1957</div>
+            <h4 data-lang="tl_1957_title">🥇 Türkiye Ligi Şampiyonluğu</h4>
+            <p data-lang="tl_1957_desc">Beşiktaş, Türkiye Profesyonel 1. Ligi'ni (bugünkü Süper Lig) ilk kez şampiyon
+              olarak tamamladı. Efsanevi kaptan Şeref Görkey döneminde kazanıldı.</p>
+            <div class="timeline-tags">
+              <span class="tag" data-lang="tag_tr_champ">Türkiye Şampiyonu</span>
+              <span class="tag" data-lang="tag_seref_gorkey">Şeref Görkey</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-row">
+          <div class="timeline-photo">
+            <img class="timeline-photo-img" src="resimler/1958.jpg" alt="1958">
+            <div class="timeline-photo-cap" data-lang="tl_1958_cap">1958 • 🌍 Avrupa'da İlk Türk Takımı</div>
+          </div>
+          <div class="timeline-line"><span class="timeline-dot" aria-hidden="true"></span></div>
+          <div class="timeline-card">
+            <div class="timeline-year">1958</div>
+            <h4 data-lang="tl_1958_title">🌍 Avrupa'da İlk Türk Takımı</h4>
+            <p data-lang="tl_1958_desc">Beşiktaş, Avrupa Kupaları'nda mücadele eden ilk Türk takımı oldu. Şampiyon
+              Kulüpler Kupası'nda Polonya şampiyonu Legia Varşova ile karşılaştı.</p>
+            <div class="timeline-tags">
+              <span class="tag" data-lang="tag_euro_cups">Avrupa Kupaları</span>
+              <span class="tag" data-lang="tag_legia">Legia Varşova</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-row">
+          <div class="timeline-photo">
+            <img class="timeline-photo-img" src="resimler/1960.jpg" alt="1960">
+            <div class="timeline-photo-cap" data-lang="tl_1960_cap">1960 • 🏆 Türkiye Kupası'nı İlk Alan Takım</div>
+          </div>
+          <div class="timeline-line"><span class="timeline-dot" aria-hidden="true"></span></div>
+          <div class="timeline-card">
+            <div class="timeline-year">1960</div>
+            <h4 data-lang="tl_1960_title">🏆 Türkiye Kupası'nı İlk Alan Takım</h4>
+            <p data-lang="tl_1960_desc">Beşiktaş, Türkiye Kupası'nı ilk kez kazanan takım oldu. Finalde Galatasaray'ı
+              4-2 yendi.</p>
+            <div class="timeline-tags">
+              <span class="tag" data-lang="tag_tr_cup">Türkiye Kupası</span>
+              <span class="tag" data-lang="tag_galatasaray">Galatasaray</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-row">
+          <div class="timeline-photo">
+            <img class="timeline-photo-img" src="resimler/1966.jpg" alt="1966">
+            <div class="timeline-photo-cap" data-lang="tl_1966_cap">1966 • 🌟 3 Kıtada Oynama Başarısı</div>
+          </div>
+          <div class="timeline-line"><span class="timeline-dot" aria-hidden="true"></span></div>
+          <div class="timeline-card">
+            <div class="timeline-year">1966</div>
+            <h4 data-lang="tl_1966_title">🌟 3 Kıtada Oynama Başarısı</h4>
+            <p data-lang="tl_1966_desc">Beşiktaş, Avrupa, Asya ve Afrika kıtalarında resmi maç oynayan ilk ve tek Türk
+              takımı oldu.</p>
+            <div class="timeline-tags">
+              <span class="tag" data-lang="tag_3_continents">3 Kıta</span>
+              <span class="tag" data-lang="tag_world_record">Dünya Rekoru</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-row">
+          <div class="timeline-photo">
+            <img class="timeline-photo-img" src="resimler/1984.jpg" alt="1984">
+            <div class="timeline-photo-cap" data-lang="tl_1984_cap">1984 • 👑 Süleyman Seba Dönemi Başlıyor</div>
+          </div>
+          <div class="timeline-line"><span class="timeline-dot" aria-hidden="true"></span></div>
+          <div class="timeline-card">
+            <div class="timeline-year">1984</div>
+            <h4 data-lang="tl_1984_title">👑 Süleyman Seba Dönemi Başlıyor</h4>
+            <p data-lang="tl_1984_desc">Süleyman Seba başkanlığa seçildi. Beşiktaş'ın altın çağı başladı. "İyi insan
+              olmadan iyi Beşiktaşlı olunmaz" felsefesiyle kulüp modernleşti.</p>
+            <div class="timeline-tags">
+              <span class="tag" data-lang="tag_seba">Süleyman Seba</span>
+              <span class="tag" data-lang="tag_golden_age">Altın Çağ</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-row">
+          <div class="timeline-photo">
+            <img class="timeline-photo-img" src="resimler/maf.jpg" alt="1991-94">
+            <div class="timeline-photo-cap" data-lang="tl_maf_cap">1991-1994 • 🔥 Üst Üste 3 Şampiyonluk</div>
+          </div>
+          <div class="timeline-line"><span class="timeline-dot" aria-hidden="true"></span></div>
+          <div class="timeline-card">
+            <div class="timeline-year">1991-1994</div>
+            <h4 data-lang="tl_maf_title">🔥 Üst Üste 3 Şampiyonluk</h4>
+            <p data-lang="tl_maf_desc">Beşiktaş, Türkiye Ligi'nde üst üste 3 kez şampiyon oldu. Metin-Ali-Feyyaz
+              üçlüsü
+              efsaneleşti. "Siyah-Beyazlı Ejderhalar" dönemi.</p>
+            <div class="timeline-tags">
+              <span class="tag" data-lang="tag_3_in_row">3 Peş Peşe</span>
+              <span class="tag" data-lang="tag_maf">Metin-Ali-Feyyaz</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-row">
+          <div class="timeline-photo">
+            <img class="timeline-photo-img" src="resimler/2003.jpg" alt="2003">
+            <div class="timeline-photo-cap" data-lang="tl_2003_cap">2003 • 🎉 100. Yıl Kutlamaları</div>
+          </div>
+          <div class="timeline-line"><span class="timeline-dot" aria-hidden="true"></span></div>
+          <div class="timeline-card">
+            <div class="timeline-year">2003</div>
+            <h4 data-lang="tl_2003_title">🎉 100. Yıl Kutlamaları</h4>
+            <p data-lang="tl_2003_desc">Beşiktaş, kuruluşunun 100. yılını muhteşem organizasyonlarla kutladı. Özel
+              maçlar, sergiler ve törenler düzenlendi.</p>
+            <div class="timeline-tags">
+              <span class="tag" data-lang="tag_100th">100. Yıl</span>
+              <span class="tag" data-lang="tag_celebrations">Kutlamalar</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-row">
+          <div class="timeline-photo">
+            <img class="timeline-photo-img" src="resimler/2015.jpg" alt="2015">
+            <div class="timeline-photo-cap" data-lang="tl_2015_cap">2015 • 🦅 Liverpool Zaferi</div>
+          </div>
+          <div class="timeline-line"><span class="timeline-dot" aria-hidden="true"></span></div>
+          <div class="timeline-card">
+            <div class="timeline-year">2015</div>
+            <h4 data-lang="tl_2015_title">🦅 "Goodbye Liverpool"</h4>
+            <p data-lang="tl_2015_desc">Atatürk Olimpiyat Stadı'nda 70 bin taraftarın önünde Beşiktaş, İngiliz devi
+              Liverpool'u penaltılarla eleyerek Avrupa'yı dize getirdi. Tarihi bir gece!</p>
+            <div class="timeline-tags">
+              <span class="tag" data-lang="tag_uel">UEFA Avrupa Ligi</span>
+              <span class="tag" data-lang="tag_tolgay">Tolgay Arslan</span>
+              <span class="tag" data-lang="tag_victory">Zafer</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-row">
+          <div class="timeline-photo">
+            <img class="timeline-photo-img" src="resimler/vodafone.jpg" alt="2016">
+            <div class="timeline-photo-cap" data-lang="tl_2016_stad_cap">2016 • 🏟 Vodafone Park Açıldı</div>
+          </div>
+          <div class="timeline-line"><span class="timeline-dot" aria-hidden="true"></span></div>
+          <div class="timeline-card">
+            <div class="timeline-year">2016</div>
+            <h4 data-lang="tl_2016_stad_title">🏟 Vodafone Park Açıldı</h4>
+            <p data-lang="tl_2016_stad_desc">Beşiktaş'ın yeni evi Vodafone Park (şimdiki Tüpraş Stadyumu) açıldı.
+              42,445
+              kapasiteli, Boğaz manzaralı modern stadyum.</p>
+            <div class="timeline-tags">
+              <span class="tag" data-lang="tag_vodafone">Vodafone Park</span>
+              <span class="tag" data-lang="tag_new_stadium">Yeni Stadyum</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-row">
+          <div class="timeline-photo">
+            <img class="timeline-photo-img" src="resimler/2016.jpg" alt="2016">
+            <div class="timeline-photo-cap" data-lang="tl_2016_champ_cap">2016 • 🏆 Şampiyon Beşiktaş</div>
+          </div>
+          <div class="timeline-line"><span class="timeline-dot" aria-hidden="true"></span></div>
+          <div class="timeline-card">
+            <div class="timeline-year">2016</div>
+            <h4 data-lang="tl_2016_champ_title">🏆 Şerefiyle Hakkıyla Şampiyon</h4>
+            <p data-lang="tl_2016_champ_desc">Vodafone Park'ın açıldığı sezonda Beşiktaş, Mario Gomez'in gol krallığı
+              ve
+              muhteşem futboluyla Süper Lig şampiyonluğuna ulaştı.</p>
+            <div class="timeline-tags">
+              <span class="tag" data-lang="tag_super_league">Süper Lig</span>
+              <span class="tag" data-lang="tag_gomez">Mario Gomez</span>
+              <span class="tag" data-lang="tag_senol">Şenol Güneş</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-row">
+          <div class="timeline-photo">
+            <img class="timeline-photo-img" src="resimler/2017.jpg" alt="2017">
+            <div class="timeline-photo-cap" data-lang="tl_2017_cap">2017 • ⭐⭐⭐ 3. Yıldız</div>
+          </div>
+          <div class="timeline-line"><span class="timeline-dot" aria-hidden="true"></span></div>
+          <div class="timeline-card">
+            <div class="timeline-year">2017</div>
+            <h4 data-lang="tl_2017_title">⭐⭐⭐ 3. Yıldız Göğsümüzde</h4>
+            <p data-lang="tl_2017_desc">Kara Kartal durdurulamıyor! Beşiktaş üst üste ikinci kez şampiyon olarak
+              armasındaki yıldız sayısını 3'e çıkardı.</p>
+            <div class="timeline-tags">
+              <span class="tag" data-lang="tag_b2b">Back to Back</span>
+              <span class="tag" data-lang="tag_3rd_star">3. Yıldız</span>
+              <span class="tag" data-lang="tag_champion">Şampiyon</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-row">
+          <div class="timeline-photo">
+            <img class="timeline-photo-img" src="resimler/2018.jpg" alt="2018">
+            <div class="timeline-photo-cap" data-lang="tl_2018_cap">2018 • 🌍 Avrupa Fatihi</div>
+          </div>
+          <div class="timeline-line"><span class="timeline-dot" aria-hidden="true"></span></div>
+          <div class="timeline-card">
+            <div class="timeline-year">2018</div>
+            <h4 data-lang="tl_2018_title">🌍 Tarihi Rekor: Namağlup Lider</h4>
+            <p data-lang="tl_2018_desc">Beşiktaş, Şampiyonlar Ligi grubundan namağlup ve lider çıkan ilk Türk takımı
+              olarak tarih yazdı. "Come to Beşiktaş" sloganı dünyayı salladı.</p>
+            <div class="timeline-tags">
+              <span class="tag" data-lang="tag_ucl">UCL</span>
+              <span class="tag" data-lang="tag_record">Rekor</span>
+              <span class="tag" data-lang="tag_undefeated">Namağlup</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-row">
+          <div class="timeline-photo">
+            <img class="timeline-photo-img" src="resimler/2021.jpg" alt="2021">
+            <div class="timeline-photo-cap" data-lang="tl_2021_cap">2021 • 🏆 Süper Lig Şampiyonu</div>
+          </div>
+          <div class="timeline-line"><span class="timeline-dot" aria-hidden="true"></span></div>
+          <div class="timeline-card">
+            <div class="timeline-year">2021</div>
+            <h4 data-lang="tl_2021_title">🏆 Süper Lig Şampiyonu</h4>
+            <p data-lang="tl_2021_desc">Sergen Yalçın yönetiminde Beşiktaş, zorlu sezonu şampiyon tamamladı. 16. Süper
+              Lig şampiyonluğu kazanıldı.</p>
+            <div class="timeline-tags">
+              <span class="tag" data-lang="tag_16th_title">16. Şampiyonluk</span>
+              <span class="tag" data-lang="tag_sergen">Sergen Yalçın</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-row">
+          <div class="timeline-photo">
+            <img class="timeline-photo-img" src="resimler/2024.jpg" alt="2024">
+            <div class="timeline-photo-cap" data-lang="tl_2024_pres_cap">2024 • 👔 Yeni Başkan Serdal Adalı</div>
+          </div>
+          <div class="timeline-line"><span class="timeline-dot" aria-hidden="true"></span></div>
+          <div class="timeline-card">
+            <div class="timeline-year">2024</div>
+            <h4 data-lang="tl_2024_pres_title">👔 Yeni Başkan Serdal Adalı</h4>
+            <p data-lang="tl_2024_pres_desc">Serdal Adalı başkanlığa seçildi. Yeni dönemde altyapıya yatırım ve genç
+              oyunculara fırsat politikası benimsendi.</p>
+            <div class="timeline-tags">
+              <span class="tag" data-lang="tag_adali">Serdal Adalı</span>
+              <span class="tag" data-lang="tag_new_era">Yeni Dönem</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-row">
+          <div class="timeline-photo">
+            <img class="timeline-photo-img" src="resimler/5-0.jpg" alt="2024">
+            <div class="timeline-photo-cap" data-lang="tl_2024_cup_cap">2024 • 🏆 Süper Kupa Zaferi</div>
+          </div>
+          <div class="timeline-line"><span class="timeline-dot" aria-hidden="true"></span></div>
+          <div class="timeline-card">
+            <div class="timeline-year">2024</div>
+            <h4 data-lang="tl_2024_cup_title">🏆 Tarihi Zafer: Beşiktaş 5 - 0 Galatasaray</h4>
+            <p data-lang="tl_2024_cup_desc">Beşiktaş, Turkcell Süper Kupa finalinde ezeli rakibi Galatasaray'ı sahadan
+              silerek 5-0'lık tarihi bir skorla mağlup etti ve kupayı müzesine götürdü.</p>
+            <div class="timeline-tags">
+              <span class="tag" data-lang="tag_super_cup">Süper Kupa</span>
+              <span class="tag" data-lang="tag_hist_score">Tarihi Skor</span>
+              <span class="tag" data-lang="tag_champ_bjk">Şampiyon Beşiktaş</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="legend-matches-wrap">
+        <div id="legendMatchesGrid"></div>
+        <div id="legendMatchPanel" class="legend-match-panel">
+          <h3 data-lang="legend_matches_select">Bir maç seç</h3>
+          <p data-lang="legend_matches_hint">Kartlardan birine tıkla.</p>
+        </div>
+      </div>
+    </div>
+
+
+
+    <!-- İstatistik-->
+    <div class="page-content" id="istatistikler">
+      <section class="hero">
+        <h2 data-lang="stats_hero_title">📊 Başarılar ve Rekorlar 📊</h2>
+        <p data-lang="stats_hero_desc">Kulübümüzün gurur verici istatistikleri</p>
+      </section>
+
+      <!-- Kulüp genel görünüm + Süper Lig puan durumu -->
+      <h3 class="section-title" data-lang="overview_title">Kulüp Genel Görünüm</h3>
+
+      <!-- SOL KUTU -->
+      <div class="tm-overview-layout">
+        <div class="tm-overview-card tm-overview-left">
+          <div class="tm-header-row">
+            <div class="tm-club-main">
+              <img alt="Beşiktaş JK" class="tm-club-logo" decoding="async" loading="lazy" src="resimler/logo.png" />
+              <div>
+                <h4 class="tm-club-name">Beşiktaş JK</h4>
+                <div class="tm-league-line" data-lang="league_info_line">
+                  Trendyol Süper Lig · Lig seviyesi: 1. Lig · Lig içi toplam: 68 sezon
+                </div>
+              </div>
+            </div>
+
+
+
+
+
+
+
+
+
+            <div class="tm-market-value">
+              <div class="label" data-lang="label_market_value">Toplam Kadro Değeri</div>
+              <div class="value">€ 167,80 mil.</div>
+              <div class="sub" data-lang="sub_market_value">Güncel piyasa değeri (Transfermarkt)</div>
+            </div>
+          </div>
+          <div class="tm-badges-row">
+            <div class="tm-badge">
+              <div class="badge-number">16</div>
+              <div class="badge-label" data-lang="badge_league">Lig Şampiyonluğu</div>
+            </div>
+            <div class="tm-badge">
+              <div class="badge-number">11</div>
+              <div class="badge-label" data-lang="badge_cup">Türkiye Kupası</div>
+            </div>
+            <div class="tm-badge">
+              <div class="badge-number">10</div>
+              <div class="badge-label" data-lang="badge_supercup">Süper Kupa</div>
+            </div>
+          </div>
+          <div class="tm-info-grid">
+            <div class="tm-info-item">
+              <span class="label" data-lang="info_squad_size">Kadro genişliği</span>
+              <span class="value" data-lang="val_squad_size">28 oyuncu</span>
+            </div>
+            <div class="tm-info-item">
+              <span class="label" data-lang="info_avg_age">Yaş ortalaması</span>
+              <span class="value">26,9</span>
+            </div>
+            <div class="tm-info-item">
+              <span class="label" data-lang="info_foreigners">Yabancı oranı</span>
+              <span class="value">%46,4</span>
+            </div>
+            <div class="tm-info-item">
+              <span class="label" data-lang="info_national">A Milli oyuncu</span>
+              <span class="value">9</span>
+            </div>
+            <div class="tm-info-item">
+              <span class="label" data-lang="info_stadium">Stadyum</span>
+              <span class="value" data-lang="val_stadium">Beşiktaş Park · 42.445 kap.</span>
+            </div>
+            <div class="tm-info-item">
+              <span class="label" data-lang="info_transfer_bal">Transfer bilançosu</span>
+              <span class="value">-41,0 mil. €</span>
+            </div>
+          </div>
+        </div>
+
+        <h4 class="section-title" data-lang="standings_header">Trendyol Süper Lig 2025-26 · 13. Hafta Puan Durumu</h4>
+        <div class="trophy-grid">
+          <h3 class="section-title" data-lang="trophy_collection_title">🏆 Beşiktaş Kupa Koleksiyonu</h3>
+          <div class="trophy-card">
+            <img alt="Süper Lig Kupası" decoding="async" loading="lazy" src="Resimler/superlig.png" />
+            <h4 data-lang="trophy_league_title">16x Süper Lig Şampiyonu</h4>
+            <p>20/21, 16/17, 15/16, 08/09, 02/03, 94/95, 91/92, 90/91, 89/90, 85/86, 81/82, 66/67, 65/66, 59/60, 57/58,
+              56/57</p>
+          </div>
+          <div class="trophy-card">
+            <img alt="Türkiye Kupası" decoding="async" loading="lazy" src="Resimler/turkiyekupasi.png" />
+            <h4 data-lang="trophy_cup_title">11x Türkiye Kupası Şampiyonu</h4>
+            <p>23/24, 20/21, 10/11, 08/09, 06/07, 05/06, 97/98, 93/94, 89/90, 88/89, 74/75</p>
+          </div>
+          <div class="trophy-card">
+            <img alt="Süper Kupa" decoding="async" loading="lazy" src="Resimler/superkupa.png" />
+            <h4 data-lang="trophy_super_title">10x Türkiye Süper Kupa Şampiyonu</h4>
+            <p>24/25, 21/22, 06/07, 97/98, 93/94, 91/92, 88/89, 85/86, 73/74, 66/67</p>
+          </div>
+        </div>
+
+
+
+
+
+
+
+
+        <!-- SAĞ: Süper Lig tablosu -->
+        <div class="tm-overview-card tm-overview-right" id="stats-standings">
+          <table class="stats-table league">
+            <thead>
+              <tr>
+                <th>NO:</th>
+                <th data-lang="th_team">Takım</th>
+                <th data-lang="th_played">O</th>
+                <th data-lang="th_won">G</th>
+                <th data-lang="th_drawn">B</th>
+                <th data-lang="th_lost">M</th>
+                <th data-lang="th_points">P</th>
+                <th data-lang="th_avg">Av</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td>🟡🔴 Galatasaray</td>
+                <td></td>
+                <td>17</td>
+                <td>13</td>
+                <td>3</td>
+                <td>1</td>
+                <td>42</td>
+                <td>+27</td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td>🟡🔵 Fenerbahçe</td>
+                <td></td>
+                <td>17</td>
+                <td>11</td>
+                <td>6</td>
+                <td>0</td>
+                <td>39</td>
+                <td>+25</td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td>🔵🔴 Trabzonspor</td>
+                <td></td>
+                <td>17</td>
+                <td>10</td>
+                <td>5</td>
+                <td>2</td>
+                <td>35</td>
+                <td>+13</td>
+              </tr>
+              <tr>
+                <td>4</td>
+                <td>🟢 Göztepe</td>
+                <td></td>
+                <td>17</td>
+                <td>9</td>
+                <td>5</td>
+                <td>3</td>
+                <td>32</td>
+                <td>+12</td>
+              </tr>
+              <tr>
+                <td>5</td>
+                <td>⚫⚪ Beşiktaş</td>
+                <td></td>
+                <td>17</td>
+                <td>8</td>
+                <td>5</td>
+                <td>4</td>
+                <td>29</td>
+                <td>8</td>
+              </tr>
+              <tr>
+                <td>6</td>
+                <td>🔴🟢 Samsunspor</td>
+                <td></td>
+                <td>17</td>
+                <td>6</td>
+                <td>7</td>
+                <td>4</td>
+                <td>25</td>
+                <td>2</td>
+              </tr>
+              <tr>
+                <td>7</td>
+                <td>⚫⚪ Başakşehir</td>
+                <td></td>
+                <td>17</td>
+                <td>6</td>
+                <td>5</td>
+                <td>6</td>
+                <td>23</td>
+                <td>+9</td>
+              </tr>
+              <tr>
+                <td>8</td>
+                <td>🔵🟡 Kocaelispor</td>
+                <td></td>
+                <td>17</td>
+                <td>6</td>
+                <td>5</td>
+                <td>6</td>
+                <td>23</td>
+                <td>-2</td>
+              </tr>
+              <tr>
+                <td>9</td>
+                <td>🔵🟢 Gaziantep</td>
+                <td></td>
+                <td>17</td>
+                <td>6</td>
+                <td>5</td>
+                <td>6</td>
+                <td>23</td>
+                <td>-6</td>
+              </tr>
+              <tr>
+                <td>10</td>
+                <td>🔴⚫ Alanyaspor</td>
+                <td></td>
+                <td>17</td>
+                <td>4</td>
+                <td>9</td>
+                <td>4</td>
+                <td>21</td>
+                <td>1</td>
+              </tr>
+              <tr>
+                <td>11</td>
+                <td>🔵🟤 Gençlerbirliği</td>
+                <td></td>
+                <td>17</td>
+                <td>5</td>
+                <td>3</td>
+                <td>9</td>
+                <td>18</td>
+                <td>-3</td>
+              </tr>
+              <tr>
+                <td>12</td>
+                <td>🔴🟣Çaykur Rizespor</td>
+                <td></td>
+                <td>17</td>
+                <td>4</td>
+                <td>6</td>
+                <td>7</td>
+                <td>18</td>
+                <td>-14</td>
+              </tr>
+              <tr>
+                <td>13</td>
+                <td>🟠🔵 Konyaspor</td>
+                <td></td>
+                <td>17</td>
+                <td>4</td>
+                <td>5</td>
+                <td>8</td>
+                <td>17</td>
+                <td>-8</td>
+              </tr>
+              <tr>
+                <td>14</td>
+                <td>🔵⚫ Kasımpaşa</td>
+                <td></td>
+                <td>17</td>
+                <td>3</td>
+                <td>6</td>
+                <td>8</td>
+                <td>15</td>
+                <td>-10</td>
+              </tr>
+              <tr>
+                <td>15</td>
+                <td>🔴🟡Antalyaspor</td>
+                <td></td>
+                <td>17</td>
+                <td>4</td>
+                <td>3</td>
+                <td>10</td>
+                <td>15</td>
+                <td>-15</td>
+              </tr>
+              <tr>
+                <td>16</td>
+                <td>🟤⚫ Kayserispor</td>
+                <td></td>
+                <td>17</td>
+                <td>2</td>
+                <td>9</td>
+                <td>6</td>
+                <td>15</td>
+                <td>-17</td>
+              </tr>
+              <tr>
+                <td>17</td>
+                <td>🔵🟠Eyüpspor</td>
+                <td></td>
+                <td>17</td>
+                <td>3</td>
+                <td>4</td>
+                <td>10</td>
+                <td>13</td>
+                <td>-14</td>
+              </tr>
+              <tr>
+                <td>18</td>
+                <td>⚫🔴Karagümrük</td>
+                <td></td>
+                <td>17</td>
+                <td>2</td>
+                <td>3</td>
+                <td>12</td>
+                <td>9</td>
+                <td>-18</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Takım Formu - Son 7 Maç -->
+      <h3 class="section-title" data-lang="form_title">Takım Formu - Son 7 Maç</h3>
+      <div class="form-wrapper" id="formWrapper">
+        <!-- JS buraya dinamik 7 sonuç koyacak -->
+      </div>
+      <!-- Maç Detay Popup -->
+      <div class="match-detail-popup" id="matchDetailPopup">
+        <div class="popup-content">
+          <span class="close-popup" id="closePopup">✖</span>
+          <div id="popupBody"></div>
+        </div>
+      </div>
+
+
+
+
+
+
+
+
+
+
+      <!-- Son maç kadrosu (saha + liste) -->
+      <h3 class="section-title" data-lang="last_match_title">Son Maç Kadrosu</h3>
+      <div class="last-match-layout">
+        <div class="last-match-left">
+          <div class="last-match-info">
+            <div class="match-league" data-lang="last_match_league">Ziraat Türkiye Kupası</div>
+            <div class="match-title">Fenerbahçe 1-2 Beşiktaş</div>
+            <div class="match-meta" data-lang="last_match_meta">23 Aralık 2025 · Tüpraş Stadyumu</div>
+            <div class="match-goals">33' Cerny</div>
+            <div class="match-goals">43' Asensio</div>
+            <div class="match-goals">90+1' Cerny</div>
+          </div>
+
+          <!-- Saha görseli -->
+          <div class="last-pitch">
+            <div class="last-pitch-inner">
+              <div class="pitch-center-circle-blue"></div>
+              <div class="pitch-box-blue top"></div>
+              <div class="pitch-box-blue bottom"></div>
+              <!-- Oyuncu chip'leri – aynen seninki -->
+              <div class="player-chip-blue" style="top: 88%; left: 50%;">
+                <span class="number">1</span><span class="name">Ersin</span>
+              </div>
+              <div class="player-chip-blue" style="top: 72%; left: 18%;">
+                <span class="number">26</span><span class="name">Jurásek</span>
+              </div>
+              <div class="player-chip-blue" style="top: 70%; left: 40%;">
+                <span class="number">30</span><span class="name">Topçu</span>
+              </div>
+              <div class="player-chip-blue" style="top: 70%; left: 60%;">
+                <span class="number">35</span><span class="name">Djalo</span>
+              </div>
+              <div class="player-chip-blue" style="top: 72%; left: 82%;">
+                <span class="number">2</span><span class="name">Gökhan</span>
+              </div>
+              <div class="player-chip-blue" style="top: 55%; left: 38%;">
+                <span class="number">8</span><span class="name">Salih</span>
+              </div>
+              <div class="player-chip-blue" style="top: 55%; left: 62%;">
+                <span class="number">10</span><span class="name">Kökçü</span>
+              </div>
+              <div class="player-chip-blue" style="top: 40%; left: 20%;">
+                <span class="number">52</span><span class="name">Devrim</span>
+              </div>
+              <div class="player-chip-blue" style="top: 38%; left: 50%;">
+                <span class="number">18</span><span class="name">Cerny</span>
+              </div>
+              <div class="player-chip-blue" style="top: 40%; left: 80%;">
+                <span class="number">7</span><span class="name">Rashica</span>
+              </div>
+              <div class="player-chip-blue" style="top: 22%; left: 50%;">
+                <span class="number">9</span><span class="name">Abraham</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="last-match-right">
+          <div class="last-match-card">
+            <h4 data-lang="label_first_11">Beşiktaş İlk 11</h4>
+            <ul class="last-xi-list">
+              <li>1 Ersin Destanoğlu (K)</li>
+              <li>2 Gökhan Sazdağı (SAB)</li>
+              <li>35 Tiago Djaló (STO)</li>
+              <li>30 Emirhan Topçu (STO)</li>
+              <li>26 Jurásek (SLB)</li>
+              <li>8 Salih (MOS)</li>
+              <li>10 Orkun Kökçü (MOS)</li>
+              <li>18 Vaclav Cerny (SOK)</li>
+              <li>7 Milot Rashica (SAK)</li>
+              <li>52 Devrim Şahin (SOL)</li>
+              <li>9 Tammy Abraham (SANTRAFOR)</li>
+            </ul>
+          </div>
+          <div class="last-match-card">
+            <h4 data-lang="label_subs">Yedekler</h4>
+            <table class="bench-table">
+              <thead>
+                <tr>
+                  <th data-lang="th_no">No</th>
+                  <th data-lang="th_player">Oyuncu</th>
+                  <th data-lang="th_pos">Mevki</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>34</td>
+                  <td>Mert Günok</td>
+                  <td>K</td>
+                </tr>
+
+                <tr>
+                  <td>14</td>
+                  <td>Felix Uduokhai</td>
+                  <td>STO</td>
+                </tr>
+                <tr>
+                  <td>22</td>
+                  <td>Taylan Bulut</td>
+                  <td>SAB</td>
+                </tr>
+                <tr>
+                  <td>17</td>
+                  <td>Demir Ege Tıknaz</td>
+                  <td>ÖL</td>
+                </tr>
+                <tr>
+                  <td>8</td>
+                  <td>Kartal Yılmaz</td>
+                  <td>ÖL</td>
+                </tr>
+                <tr>
+                  <td>20</td>
+                  <td>Necip Uysal</td>
+                  <td>ÖL</td>
+                </tr>
+                <tr>
+                  <td>3</td>
+                  <td>Gabriel Paulısta</td>
+                  <td>STO</td>
+                </tr>
+                <tr>
+                  <td>33</td>
+                  <td>Ridvan Yılmaz</td>
+                  <td>SOB</td>
+                </tr>
+                <tr>
+                  <td>99</td>
+                  <td>Emre Bilgin</td>
+                  <td>KAL</td>
+                </tr>
+                <tr>
+                  <td>80</td>
+                  <td>Ahmet Sami Bircan</td>
+                  <td>SAN</td>
+                </tr>
+              </tbody>
+            </table>
+            <p class="coach-line"><span data-lang="label_coach">Teknik Direktör:</span> <strong>Sergen Yalçın</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mini istatistik kutuları -->
+      <div class="stats-card stats-mini-grid">
+        <div class="mini-box">
+          <h5 data-lang="mini_top_scorer">Gol Kralı</h5>
+          <p><strong>Tammy Abraham</strong> – 7 <span data-lang="txt_goals">gol</span></p>
+        </div>
+        <div class="mini-box">
+          <h5 data-lang="mini_assist_king">Asist Kralı</h5>
+          <p><strong>Cerny</strong> – 6 <span data-lang="txt_assists">asist</span></p>
+        </div>
+        <div class="mini-box">
+          <h5 data-lang="mini_least_conceded">En Az Gol Yiyen</h5>
+          <p><strong>Ersin</strong> – 11 <span data-lang="txt_goals">gol</span></p>
+        </div>
+        <div class="mini-box">
+          <h5 data-lang="mini_mvp">Öne Çıkan Oyuncu</h5>
+          <p><strong>El-Bilal Toure</strong> – 4 <span data-lang="txt_goals">gol</span>, 5 <span
+              data-lang="txt_assists">asist</span></p>
+        </div>
+      </div>
+
+
+      <!-- GEÇMİŞ SEZON İSTATİSTİKLERİ – SADECE BU SAYFADA -->
+      <h3 class="section-title" data-lang="past_seasons_title">Geçmiş Sezon İstatistikleri (Temsili)</h3>
+      <div class="stats-layout">
+        <div class="stats-card">
+          <h4 data-lang="last_5_seasons_title">Son 5 Sezon – Süper Lig Performansı</h4>
+          <table class="stats-table">
+            <thead>
+              <tr>
+                <th data-lang="th_season">Sezon</th>
+                <th data-lang="th_played">O</th>
+                <th data-lang="th_won">G</th>
+                <th data-lang="th_drawn">B</th>
+                <th data-lang="th_lost">M</th>
+                <th data-lang="th_gf">AG</th>
+                <th data-lang="th_ga">YG</th>
+                <th data-lang="th_points">P</th>
+                <th data-lang="th_rank">Sıra</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>21</td>
+                <td>40</td>
+                <td>26</td>
+                <td>6</td>
+                <td>8</td>
+                <td>89</td>
+                <td>44</td>
+                <td>84</td>
+                <td>1.</td>
+              </tr>
+              <tr>
+                <td>22</td>
+                <td>38</td>
+                <td>16</td>
+                <td>11</td>
+                <td>11</td>
+                <td>56</td>
+                <td>48</td>
+                <td>59</td>
+                <td>6.</td>
+              </tr>
+              <tr>
+                <td>23</td>
+                <td>36</td>
+                <td>23</td>
+                <td>8</td>
+                <td>5</td>
+                <td>78</td>
+                <td>36</td>
+                <td>77</td>
+                <td>3.</td>
+              </tr>
+              <tr>
+                <td>24</td>
+                <td>38</td>
+                <td>17</td>
+                <td>8</td>
+                <td>13</td>
+                <td>65</td>
+                <td>51</td>
+                <td>59</td>
+                <td>6.</td>
+              </tr>
+              <tr>
+                <td>25</td>
+                <td>34</td>
+                <td>21</td>
+                <td>7</td>
+                <td>6</td>
+                <td>62</td>
+                <td>31</td>
+                <td>70</td>
+                <td>2.</td>
+              </tr>
+            </tbody>
+          </table>
+          <p style="font-size:0.8rem;opacity:0.8;margin-top:0.4rem;" data-lang="stats_note">
+          </p>
+        </div>
+
+        <div class="stats-card">
+          <h4 data-lang="euro_cups_title">Avrupa Kupaları Özeti (Seçili Sezonlar)</h4>
+          <table class="stats-table">
+            <thead>
+              <tr>
+                <th data-lang="th_season">Sezon</th>
+                <th data-lang="th_org">Organizasyon</th>
+                <th data-lang="th_stage">Aşama</th>
+                <th data-lang="th_played">Maç</th>
+                <th data-lang="th_won">G</th>
+                <th data-lang="th_drawn">B</th>
+                <th data-lang="th_lost">M</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>2016-17</td>
+                <td>UEFA Avrupa Ligi</td>
+                <td>Çeyrek Final</td>
+                <td>14</td>
+                <td>7</td>
+                <td>4</td>
+                <td>3</td>
+              </tr>
+              <tr>
+                <td>2017-18</td>
+                <td>Şampiyonlar Ligi</td>
+                <td>Son 16</td>
+                <td>8</td>
+                <td>4</td>
+                <td>2</td>
+                <td>2</td>
+              </tr>
+              <tr>
+                <td>2020-21</td>
+                <td>Şampiyonlar Ligi</td>
+                <td>Gruplar</td>
+                <td>6</td>
+                <td>1</td>
+                <td>1</td>
+                <td>4</td>
+              </tr>
+              <tr>
+                <td>2022-23</td>
+                <td>Konferans Ligi</td>
+                <td>Gruplar</td>
+                <td>8</td>
+                <td>4</td>
+                <td>2</td>
+                <td>2</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+
+
+      <!-- OYUNCU İSTATİSTİKLERİ – SADECE İSTATİSTİKLER SAYFASINDA -->
+      <h3 class="section-title" data-lang="player_stats_title">Oyuncu İstatistikleri</h3>
+      <div class="stats-card player-stats-wrapper">
+        <div class="player-stats-header">
+          <p data-lang="player_stats_note">
+          </p>
+          
+        </div>
+        <div class="player-stats-scroll">
+          <table class="stats-table player-stats-table" id="playerStatsTable">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th data-lang="th_player">Oyuncu</th>
+                <th data-lang="th_country">Ülke</th>
+                <th data-lang="th_pos">Mevki</th>
+                <th data-lang="th_played">Maç</th>
+                <th data-lang="th_11">İlk 11</th>
+                <th data-lang="th_goals">Gol</th>
+                <th data-lang="th_assists">Asist</th>
+                <th data-lang="th_yellow">Sarı</th>
+                <th data-lang="th_red">Kırmızı</th>
+                <th data-lang="th_mins">Dakika</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td>Mert Günok</td>
+                <td>🇹🇷</td>
+                <td>Kaleci</td>
+                <td>13</td>
+                <td>13</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>1.170'</td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td>Jonas Svensson</td>
+                <td>🇳🇴</td>
+                <td>Sağ Bek</td>
+                <td>10</td>
+                <td>10</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>720'</td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td>Gabriel Paulista</td>
+                <td>🇧🇷</td>
+                <td>Stoper</td>
+                <td>17</td>
+                <td>17</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>1.366'</td>
+              </tr>
+              <tr>
+                <td>4</td>
+                <td>Wilfred Ndidi</td>
+                <td>🇳🇬</td>
+                <td>Ön Libero</td>
+                <td>16</td>
+                <td>16</td>
+                <td>1</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>1.376'</td>
+              </tr>
+              <tr>
+                <td>5</td>
+                <td>Demir Ege Tıknaz</td>
+                <td>🇹🇷</td>
+                <td>Ön Libero</td>
+                <td>16</td>
+                <td>1</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>23'</td>
+              </tr>
+              <tr>
+                <td>6</td>
+                <td>Gökhan Sazdağı</td>
+                <td>🇹🇷</td>
+                <td>Sağ Bek</td>
+                <td>13</td>
+                <td>13</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>1.081'</td>
+              </tr>
+              <tr>
+                <td>7</td>
+                <td>Milot Rashica</td>
+                <td>🇽🇰</td>
+                <td>Sağ Kanat</td>
+                <td>18</td>
+                <td>18</td>
+                <td>2</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>941'</td>
+              </tr>
+              <tr>
+                <td>8</td>
+                <td>Salih Uçan</td>
+                <td>🇹🇷</td>
+                <td>Merkez Orta Saha</td>
+                <td>7</td>
+                <td>-</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>364'</td>
+              </tr>
+              <tr>
+                <td>9</td>
+                <td>Tammy Abraham</td>
+                <td>🇬🇧</td>
+                <td>Santrafor</td>
+                <td>24</td>
+                <td>24</td>
+                <td>12</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>1.724'</td>
+              </tr>
+              <tr>
+                <td>10</td>
+                <td>Orkun Kökçü</td>
+                <td>🇹🇷</td>
+                <td>Merkez Orta Saha</td>
+                <td>20</td>
+                <td>20</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>1.637'</td>
+              </tr>
+              <tr>
+                <td>11</td>
+                <td>Cengiz Ünder</td>
+                <td>🇹🇷</td>
+                <td>Sağ Kanat</td>
+                <td>11</td>
+                <td>11</td>
+                <td>4</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>524'</td>
+              </tr>
+              <tr>
+                <td>14</td>
+                <td>Felix Uduokhai</td>
+                <td>🇩🇪</td>
+                <td>Stoper</td>
+                <td>11</td>
+                <td>11</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>835'</td>
+              </tr>
+              <tr>
+                <td>18</td>
+                <td>Vaclav Cerny</td>
+                <td>🇨🇿</td>
+                <td>Sağ Kanat</td>
+                <td>14</td>
+                <td>14</td>
+                <td>5</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>1.084'</td>
+              </tr>
+              <tr>
+                <td>19</td>
+                <td>El Bilal Touré</td>
+                <td>🇲🇱</td>
+                <td>Santrafor</td>
+                <td>12</td>
+                <td>4</td>
+                <td>4</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>970'</td>
+              </tr>
+              <tr>
+                <td>20</td>
+                <td>Necip Uysal</td>
+                <td>🇹🇷</td>
+                <td>Ön Libero</td>
+                <td>3</td>
+                <td>-</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>84'</td>
+              </tr>
+              <tr>
+                <td>22</td>
+                <td>Taylan Bulut</td>
+                <td>🇹🇷</td>
+                <td>Sağ Bek</td>
+                <td>6</td>
+                <td>-</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>277'</td>
+              </tr>
+              <tr>
+                <td>25</td>
+                <td>Emrecan Terzi</td>
+                <td>🇹🇷</td>
+                <td>Sol Bek</td>
+                <td>2</td>
+                <td>-</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>42'</td>
+              </tr>
+              <tr>
+                <td>26</td>
+                <td>Jota Silva</td>
+                <td>🇵🇹</td>
+                <td>Sol Kanat</td>
+                <td>8</td>
+                <td>3</td>
+                <td>3</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>265'</td>
+              </tr>
+              <tr>
+                <td>27</td>
+                <td>Rafa Silva</td>
+                <td>🇵🇹</td>
+                <td>Forvet Arkası</td>
+                <td>16</td>
+                <td>16</td>
+                <td>5</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>1.360'</td>
+              </tr>
+              <tr>
+                <td>30</td>
+                <td>Ersin Destanoğlu</td>
+                <td>🇹🇷</td>
+                <td>Kaleci</td>
+                <td>11</td>
+                <td>11</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>990'</td>
+              </tr>
+              <tr>
+                <td>32</td>
+                <td>João Mário</td>
+                <td>🇵🇹</td>
+                <td>On Numara</td>
+                <td>3</td>
+                <td>-</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>90'</td>
+              </tr>
+              <tr>
+                <td>33</td>
+                <td>Rıdvan Yılmaz</td>
+                <td>🇹🇷</td>
+                <td>Sol Bek</td>
+                <td>10</td>
+                <td>-</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>744'</td>
+              </tr>
+              <tr>
+                <td>35</td>
+                <td>Tiago Djaló</td>
+                <td>🇵🇹</td>
+                <td>Stoper</td>
+                <td>12</td>
+                <td>12</td>
+                <td>1</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>933'</td>
+              </tr>
+              <tr>
+                <td>52</td>
+                <td>Devrim Şahin</td>
+                <td>🇹🇷</td>
+                <td>Sol Kanat</td>
+                <td>4</td>
+                <td>-</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>233'</td>
+              </tr>
+              <tr>
+                <td>53</td>
+                <td>Emirhan Topçu</td>
+                <td>🇹🇷</td>
+                <td>Stoper</td>
+                <td>19</td>
+                <td>19</td>
+                <td>1</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>1.575'</td>
+              </tr>
+              <tr>
+                <td>91</td>
+                <td>Mustafa Hekimoğlu</td>
+                <td>🇹🇷</td>
+                <td>Santrafor</td>
+                <td>5</td>
+                <td>-</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>88'</td>
+              </tr>
+              <tr>
+                <td>99</td>
+                <td>Emre Bilgin</td>
+                <td>🇹🇷</td>
+                <td>Kaleci</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0</td>
+                <td>0'</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+    <!-- İletişim -->
+    <div class="page-content" id="iletisim">
+
+      <h2 class="section-title" data-lang="about_title">Hakkımızda</h2>
+      <div class="contact-layout contact-v2">
+
+        <!-- SOL: Kayıt / Giriş + Üyeler + Emeği Geçenler -->
+        <div class="contact-panel">
+          <div class="auth-card">
+            <h3 class="contact-panel-title" id="loginTitle" data-lang="auth_title">Kayıt Ol / Giriş Yap</h3>
+            <p class="contact-panel-sub" id="loginDesc" data-lang="auth_desc">
+              Mesaj göndermek ve yorum bırakmak için e-posta ile giriş yap. (Demo: sadece bu cihazda saklanır)
+            </p>
+            <div aria-label="Kayıt ve giriş sekmeleri" class="auth-tabs" role="tablist">
+              <button aria-selected="true" class="auth-tab active" data-tab="login" type="button"
+                data-lang="btn_login">Giriş</button>
+              <button aria-selected="false" class="auth-tab" data-tab="register" type="button"
+                data-lang="btn_register">Kayıt Ol</button>
+            </div>
+            <div class="auth-status" id="authStatus">
+              <span aria-hidden="true" class="dot"></span>
+              <span id="authStatusText" data-lang="status_not_logged">Giriş yapılmadı</span>
+            </div>
+
+            <!-- GİRİŞ (tek e-posta) -->
+            <form autocomplete="on" class="auth-form" data-form="login" id="loginEmailForm">
+              <div class="form-group">
+                <label for="loginEmail" id="labelLoginEmail" data-lang="label_email">E-posta</label>
+                <input id="loginEmail" placeholder="ornek@mail.com" required="" type="email">
+                </input>
+              </div>
+              <div class="form-group">
+                <label for="loginPassword" id="labelLoginPassword" data-lang="label_password">Şifre</label>
+                <input id="loginPassword" placeholder="Şifren" required="" type="password" />
+              </div>
+              <label class="remember-row">
+                <input id="rememberMe" type="checkbox" />
+                <span id="rememberText" data-lang="label_remember">Beni hatırla</span>
+              </label>
+              <div class="login-actions">
+                <button class="btn" id="loginBtn" type="submit" data-lang="btn_login_submit">Giriş</button>
+                <button class="btn ghost-btn" id="logoutBtn" style="display:none;" type="button"
+                  data-lang="btn_logout">Çıkış</button>
+              </div>
+              <p class="form-message" id="loginMessage" style="display:none;"></p>
+              <p class="login-note" id="loginNote">
+              </p>
+            </form>
+
+
+            <!-- KAYIT (e-posta ile) -->
+            <form autocomplete="on" class="auth-form hidden" data-form="register" id="registerEmailForm">
+              <div class="form-group">
+                <label for="registerNick" id="labelRegisterNick" data-lang="label_nickname">Takma Ad</label>
+                <input id="registerNick" placeholder="Örn: KaraKartal1903" required="" type="text" />
+              </div>
+              <div class="form-group">
+                <label for="registerEmail" id="labelRegisterEmail" data-lang="label_email">E-posta</label>
+                <input id="registerEmail" placeholder="ornek@mail.com" required="" type="email" />
+              </div>
+              <div class="form-group">
+                <label for="registerPassword" id="labelRegisterPassword" data-lang="label_password">Şifre</label>
+                <input id="registerPassword" placeholder="En az 6 karakter" required="" type="password" />
+              </div>
+              <button class="btn" id="registerBtn" type="submit" data-lang="btn_register_submit">Kayıt Ol</button>
+              <p class="form-message" id="registerMessage" style="display:none;"></p>
+            </form>
+
+            <!-- SOL ALT: Üyeler -->
+            <div class="member-box">
+              <div class="member-head">
+                <h4 class="member-title">👥 Daha önce üye olanlar</h4>
+                <span class="member-badge" id="memberCountBadge">0</span>
+              </div>
+              <ul class="member-list" id="memberList"></ul>
+              <p class="member-foot" id="memberFoot">Toplam kayıtlı üye sayısı: <strong id="memberCountText">0</strong>
+              </p>
+            </div>
+
+            <!-- Emeği geçenler  -->
+            <div class="contributors">
+              <h3 id="contributorsTitle" data-lang="contributors_title">Emeği Geçenler</h3>
+              <ul class="contributors-list">
+                <li>
+                  <span class="contrib-role" id="contrib1Role" data-lang="role_dev">Proje / Geliştirme</span>
+                  <span class="contrib-name" id="contrib1Name">Osman</span>
+                </li>
+                <li>
+                  <span class="contrib-role" id="contrib2Role">Tasarım / UI</span>
+                  <span class="contrib-name" id="contrib2Name">Zeynep</span>
+                </li>
+                <li>
+                  <span class="contrib-role" id="contrib3Role">İçerik</span>
+                  <span class="contrib-name" id="contrib3Name">Serhat</span>
+                </li>
+              </ul>
+              <p class="credits-foot" id="creditsFoot">
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- SAĞ: Mesaj + Yorumlar -->
+        <div class="contact-form-container">
+          <div class="contact-card">
+            <h3 class="contact-card-title" id="contactRightTitle" data-lang="contact_msg_title">Mesaj Gönder</h3>
+            <div class="contact-locked-note" id="contactLockedNote" data-lang="msg_locked">
+              🔒 Mesaj göndermek için önce kayıt ol veya giriş yap.
+            </div>
+            <form class="contact-form" id="contactForm">
+              <div class="form-group">
+                <label for="contactPage" id="labelContactPage" data-lang="label_which_page">Hangi sayfa için?</label>
+                <select id="contactPage" required>
+                  <option value="" selected disabled data-lang="option_select">Seçiniz</option>
+                  <option data-lang="nav_home">Ana Sayfa</option>
+                  <option data-lang="nav_squad">Kadro</option>
+                  <option data-lang="nav_legends">Efsaneler</option>
+                  <option data-lang="nav_history">Tarih</option>
+                  <option data-lang="nav_stats">İstatistikler</option>
+                  <option data-lang="nav_club">Kulüp</option>
+                  <option data-lang="nav_contact">Hakkımızda</option>
+                  <option data-lang="nav_games">Oyunlar</option>
+                </select>
+              </div>
+
+
+
+
+              <div class="form-group">
+                <label for="message" id="labelMessage" data-lang="label_message">Mesaj</label>
+                <textarea id="message" name="message" placeholder="Mesajınız..." required="" rows="6"></textarea>
+              </div>
+              <button class="btn" id="sendMessageBtn" type="submit" data-lang="btn_send">Gönder</button>
+              <p class="form-message" id="formMessageBox" style="display:none;"></p>
+              <p class="contact-direct" id="directMailText">
+              </p>
+            </form>
+
+            <div class="contact-divider"></div>
+            <div class="comment-card" id="commentCard">
+              <div class="comment-head">
+                <h3 class="comment-title" data-lang="comments_title">💬 Yorumlar</h3>
+                <span class="comment-badge" id="commentCountBadge">0</span>
+              </div>
+              <form class="comment-form" id="commentForm">
+                <div class="comment-grid">
+                  <div class="form-group">
+                    <label for="commentName" data-lang="label_name">İsim</label>
+                    <input id="commentName" type="text" placeholder="" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="commentEmail" data-lang="label_email">E-posta</label>
+                    <input id="commentEmail" type="email" placeholder="ornek@mail.com" required>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="commentPage" data-lang="label_which_page">Hangi sayfa?</label>
+                  <select id="commentPage" required>
+                    <option value="" selected disabled data-lang="option_select">Seçiniz</option>
+                    <option data-lang="nav_home">Ana Sayfa</option>
+                    <option data-lang="nav_squad">Kadro</option>
+                    <option data-lang="nav_legends">Efsaneler</option>
+                    <option data-lang="nav_history">Tarih</option>
+                    <option data-lang="nav_stats">İstatistikler</option>
+                    <option data-lang="nav_club">Kulüp</option>
+                    <option data-lang="nav_contact">Hakkımızda</option>
+                    <option data-lang="nav_games">Oyunlar</option>
+                  </select>
+                </div>
+
+
+                <textarea id="commentText" placeholder="..." required rows="3"></textarea>
+                <button class="btn" id="commentBtn" type="submit" data-lang="btn_post_comment">Yorum Bırak</button>
+                <p class="form-message" id="commentMessageBox" style="display:none;"></p>
+              </form>
+              <div class="comment-list" id="commentList">
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+
+
+
+
+
+
+
+
+        <!-- Oyunlar Bölümü -->
+        <h3 class="section-title games-main-title" data-lang="games_section_title">🎮 Oyunlar</h3>
+        <div class="games-full-grid" id="gamesGridMain">
+
+          <div class="game-card-v2" data-requires-auth="1" data-game="kadro">
+            <h4 data-lang="game_squad_title">⚽ Kadro Yap</h4>
+            <p data-lang="game_squad_desc">Kendi hayalindeki Beşiktaş 11'ini oluştur!</p>
+            <p class="game-tags" data-lang="game_squad_tags">🎯 Formasyonlar • 💎 Efsaneler • ⭐ Güncel Kadro</p>
+          </div>
+
+          <div class="game-card-v2" data-requires-auth="1" data-game="tahmin">
+            <h4 data-lang="game_guess_title">🤔 Oyuncu Bil</h4>
+            <p data-lang="game_guess_desc">İpuçlarından oyuncuyu tahmin et.</p>
+            <p class="game-tags" data-lang="game_guess_tags">💡 İpuçları • 🏅 Skor</p>
+          </div>
+
+          <div class="game-card-v2" data-requires-auth="1" data-game="quiz">
+            <h4 data-lang="game_quiz_title">📚 BJK Bilgi Yarışması</h4>
+            <p data-lang="game_quiz_desc">Beşiktaş tarihi hakkında quiz çöz.</p>
+            <p class="game-tags" data-lang="game_quiz_tags">❓ Sorular • 🏅 Skor</p>
+          </div>
+
+          <div class="game-card-v2" data-requires-auth="1" data-game="penalti">
+            <h4 data-lang="game_pen_title">🥅 Penaltı Ustası</h4>
+            <p data-lang="game_pen_desc">Saha üstünde şut çek, gol at!</p>
+            <p class="game-tags" data-lang="game_pen_tags">⚽ Şut • 🎯 Hedef • 🏅 Skor</p>
+          </div>
+
+          <div class="game-card-v2" data-requires-auth="1" data-game="hafiza">
+            <h4 data-lang="game_mem_title">🧠 BJK Hafıza</h4>
+            <p data-lang="game_mem_desc">Kartları eşleştir, en hızlı sürede bitir.</p>
+            <p class="game-tags" data-lang="game_mem_tags">🃏 Eşleştirme • ⏱ Süre • 🏅 Skor</p>
+          </div>
+
+          <div class="game-card-v2" data-requires-auth="1" data-game="kartlar">
+            <h4 data-lang="game_cards_title">🃏 Bilgi Kartları</h4>
+            <p data-lang="game_cards_desc">Fotoğrafla oyuncuyu tanı, puan topla.</p>
+            <p class="game-tags" data-lang="game_cards_tags">🖼 Foto • 🧩 Çoktan seçmeli • 🏅 Skor</p>
+          </div>
+
+          <div class="game-card-v2" data-requires-auth="1" data-game="kelime">
+            <h4 data-lang="game_word_title">🧩 Kartal Kelime</h4>
+            <p data-lang="game_word_desc">Karışık harflerden ismi bul.</p>
+            <p class="game-tags" data-lang="game_word_tags">🔤 Anagram • ✅ Seri • 🏅 Skor</p>
+          </div>
+
+          <div class="game-card-v2" data-requires-auth="1" data-game="refleks">
+            <h4 data-lang="game_reflex_title">⚡ Refleks Testi</h4>
+            <p data-lang="game_reflex_desc">Yeşil olunca tıkla! En iyi süreyi yap.</p>
+            <p class="game-tags" data-lang="game_reflex_tags">⏱ ms • 🏅 Rekor</p>
+          </div>
+
+        </div>
+
+        <!-- OYUN SKOR PANELİ (HUD) -->
+        <div class="card" id="gameHud">
+          <h3 data-lang="hud_title">🏁 Oyun Skorların</h3>
+          <div class="hud-row">
+            <span data-lang="label_total_score">Toplam Skor:</span>
+            <strong id="totalScore">0</strong>
+          </div>
+          <div class="hud-row hud-mini" id="scoreBreakdown" data-lang="hud_breakdown">
+            Kadro: 0 • Tahmin: 0 • Quiz: 0 • Penaltı: 0 • Hafıza: 0 • Kartlar: 0 • Kelime: 0 • Refleks: 0
+          </div>
+          <button class="btn ghost-btn" id="resetScoresBtn" type="button" data-lang="btn_reset_scores">Skorları
+            Sıfırla</button>
+
+          <div class="leaderboard" id="leaderboardPanel">
+            <div class="lb-head">
+              <h4 data-lang="lb_title">🏆 Liderlik Tablosu</h4>
+              <p class="lb-sub" data-lang="lb_desc">Giriş yapan kullanıcılar arasında toplam skora göre sıralama</p>
+            </div>
+            <div class="lb-table-wrap">
+              <table class="lb-table" aria-label="Liderlik tablosu">
+                <thead>
+                  <tr>
+                    <th>#</th>
+                    <th data-lang="th_user">Kullanıcı</th>
+                    <th data-lang="th_total">Toplam</th>
+                    <th data-lang="th_update">Güncelleme</th>
+                  </tr>
+                </thead>
+                <tbody id="leaderboardBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div class="card game-area" id="gameArea" style="display:block; margin-top:1.5rem;">
+          <p data-lang="game_start_hint">Bir oyuna tıklayarak başlayabilirsin.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+
+  <!-- FOOTER -->
+  <footer>
+    <p style="font-size: 1.2rem; margin-bottom: 1rem;" data-lang="footer_BJK">© 2025 Beşiktaş Jimnastik Kulübü |
+      Tüm
+      Hakları Saklıdır</p>
+    <p style="font-size: 1.1rem; margin-bottom: 0.5rem;" data-lang="footer_kartal_pençesi">⚫⚪ Kartal Pençesi -
+      1903'ten Bugüne ⚫⚪</p>
+    <p style="font-size: 0.9rem; opacity: 0.7;" data-lang="footer_fan_sitesi">Bu site taraftar tarafından
+      oluşturulmuş
+      bir fan sitesidir.</p>
+
+
+    <div class="social-links">
+      <a href="https://www.facebook.com/besiktas" target="_blank"><img alt="Facebook" decoding="async" loading="lazy"
+          src="resimler/face.png" /> Facebook</a>
+      <a href="https://www.twitter.com/besiktas" target="_blank"><img alt="Twitter" decoding="async" loading="lazy"
+          src="resimler/x.png" /> Twitter</a>
+      <a href="https://www.instagram.com/besiktas" target="_blank"><img alt="İnsatagram" decoding="async" loading="lazy"
+          src="resimler/insta.jpg" /> Instagram</a>
+      <a href="https://www.youtube.com/besiktas" target="_blank"><img alt="You Tube" decoding="async" loading="lazy"
+          src="resimler/you.png" /> YouTube</a>
+    </div>
+  </footer>
+
+  <!-- Oyuncu Detay Modalı -->
+  <div class="player-modal" id="playerModal">
+    <div class="player-modal-content">
+      <div class="player-modal-close" onclick="closePlayerModal()">×</div>
+      <div class="player-modal-img" id="modalPlayerImg">⚽</div>
+      <h3 id="modalPlayerName">Oyuncu Adı</h3>
+      <p id="modalPlayerPos"></p>
+      <p id="modalPlayerValue"></p>
+      <p id="modalPlayerCountry"></p>
+    </div>
+  </div>
+  <!-- ================= EFSANE MAÇ MODAL (Video + Detay) ================= -->
+  <div aria-hidden="true" aria-label="Efsane maç videosu" class="match-modal" id="matchModal" role="dialog">
+    <div class="match-modal-card" role="document">
+      <div class="match-modal-top">
+        <strong id="matchModalTitle">Efsane Maç</strong>
+        <button aria-label="Kapat" class="match-modal-close" id="matchModalClose" type="button">✕</button>
+      </div>
+      <div class="match-modal-body">
+        <div class="match-modal-meta" id="matchModalMeta"></div>
+        <div class="match-modal-video" id="matchModalVideoWrap"></div>
+        <div class="match-modal-text" id="matchModalText"></div>
+      </div>
+    </div>
+  </div>
+  <div aria-hidden="true" class="news-modal" id="newsModal">
+    <div class="news-modal-overlay" data-close="true"></div>
+    <div aria-labelledby="newsModalTitle" aria-modal="true" class="news-modal-card" role="dialog">
+      <button aria-label="Kapat" class="news-modal-close" id="newsModalClose" type="button">✕</button>
+      <div class="news-modal-head">
+        <div class="news-chip" id="newsModalChip">Haber</div>
+        <h3 id="newsModalTitle">Haber Başlığı</h3>
+        <div class="news-modal-date" id="newsModalDate">Tarih</div>
+      </div>
+      <div class="news-modal-body" id="newsModalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
